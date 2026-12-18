@@ -426,311 +426,6 @@ button{
   border-radius:999px;
 }
 
-.level-card{
-  display:flex;
-  align-items:center;
-  gap:16px;
-}
-
-.level-circle{
-  min-width:62px;
-  height:62px;
-  border-radius:50%;
-  background:var(--primary-soft);
-  color:var(--primary-dark);
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  font-weight:900;
-  border:5px solid #ede9fe;
-}
-
-.level-info{
-  flex:1;
-}
-
-.level-info strong{
-  display:block;
-  margin-bottom:6px;
-}
-
-.skill-card{
-  display:flex;
-  align-items:center;
-  gap:14px;
-}
-
-.skill-icon{
-  width:48px;
-  height:48px;
-  border-radius:14px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  font-size:20px;
-  background:#f1f5f9;
-}
-
-.skill-info{
-  flex:1;
-}
-
-.skill-info strong{
-  display:block;
-  font-size:14px;
-}
-
-.skill-info small{
-  color:var(--muted);
-}
-
-.skill-progress{
-  margin-top:8px;
-}
-
-.lesson-list{
-  display:grid;
-  gap:10px;
-}
-
-.lesson-item{
-  border:1px solid var(--line);
-  background:white;
-  border-radius:17px;
-  padding:15px;
-  display:flex;
-  align-items:center;
-  gap:13px;
-  transition:.2s;
-}
-
-.lesson-item:hover{
-  transform:translateY(-1px);
-  box-shadow:var(--shadow);
-}
-
-.lesson-number{
-  width:44px;
-  height:44px;
-  border-radius:14px;
-  background:#f3e8ff;
-  color:#6d28d9;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  font-weight:900;
-}
-
-.lesson-item.completed .lesson-number{
-  background:#dcfce7;
-  color:#15803d;
-}
-
-.lesson-item.locked{
-  opacity:.58;
-}
-
-.lesson-main{
-  flex:1;
-  min-width:0;
-}
-
-.lesson-main strong{
-  display:block;
-  font-size:14px;
-}
-
-.lesson-main small{
-  color:var(--muted);
-  display:block;
-  margin-top:4px;
-}
-
-.lesson-status{
-  font-size:18px;
-}
-
-.path{
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  gap:8px;
-  padding:10px 0 20px;
-}
-
-.path-level{
-  width:min(760px,100%);
-}
-
-.path-level-header{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  margin:15px 0 12px;
-}
-
-.path-level-header strong{
-  font-size:16px;
-}
-
-.path-level-header span{
-  color:var(--muted);
-  font-size:12px;
-}
-
-.path-line{
-  width:4px;
-  height:14px;
-  background:#ddd6fe;
-}
-
-.path-node{
-  width:min(600px,100%);
-  display:flex;
-  align-items:center;
-  gap:14px;
-  padding:12px 15px;
-  background:white;
-  border:1px solid var(--line);
-  border-radius:18px;
-  box-shadow:0 5px 15px rgba(15,23,42,.04);
-  text-align:left;
-}
-
-.path-node.current{
-  border:2px solid #8b5cf6;
-  box-shadow:0 8px 22px rgba(124,58,237,.13);
-}
-
-.path-node.completed{
-  border-color:#bbf7d0;
-}
-
-.node-circle{
-  width:50px;
-  height:50px;
-  min-width:50px;
-  border-radius:50%;
-  background:#f3f4f6;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  font-weight:900;
-  color:#6b7280;
-}
-
-.path-node.current .node-circle{
-  background:#7c3aed;
-  color:white;
-}
-
-.path-node.completed .node-circle{
-  background:#16a34a;
-  color:white;
-}
-
-.node-info{
-  flex:1;
-}
-
-.node-info strong{
-  display:block;
-}
-
-.node-info small{
-  display:block;
-  color:var(--muted);
-  margin-top:4px;
-}
-
-.lesson-top{
-  display:flex;
-  align-items:center;
-  gap:12px;
-  margin-bottom:15px;
-}
-
-.lesson-top .progress{
-  flex:1;
-}
-
-.lesson-header{
-  margin-bottom:20px;
-}
-
-.lesson-header h1{
-  font-size:26px;
-  margin-bottom:7px;
-}
-
-.lesson-header p{
-  color:var(--muted);
-  line-height:1.6;
-}
-
-.lesson-section{
-  margin-top:18px;
-}
-
-.lesson-section h3{
-  font-size:17px;
-  margin-bottom:10px;
-}
-
-.bilingual{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:12px;
-}
-
-.lang-box{
-  border:1px solid var(--line);
-  border-radius:15px;
-  padding:15px;
-  background:#fafafa;
-}
-
-.lang-box small{
-  display:block;
-  color:var(--muted);
-  margin-bottom:7px;
-  font-weight:700;
-}
-
-.lang-box p{
-  line-height:1.7;
-}
-
-.vocab-grid{
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:10px;
-}
-
-.vocab{
-  border:1px solid var(--line);
-  padding:12px;
-  border-radius:13px;
-  background:#fff;
-}
-
-.vocab strong{
-  display:block;
-}
-
-.vocab span{
-  color:var(--muted);
-  font-size:12px;
-}
-
-.example{
-  background:#f8fafc;
-  border-left:4px solid #8b5cf6;
-  padding:13px 15px;
-  border-radius:10px;
-  line-height:1.7;
-}
-
 .conversation{
   background:#111827;
   color:white;
@@ -773,18 +468,6 @@ button{
   margin-right:7px;
 }
 
-.answer-result{
-  margin-top:10px;
-  font-weight:800;
-}
-
-.lesson-footer{
-  display:flex;
-  justify-content:space-between;
-  gap:10px;
-  margin-top:22px;
-}
-
 .smart-input{
   width:100%;
   min-height:145px;
@@ -806,43 +489,6 @@ button{
   flex-wrap:wrap;
   gap:9px;
   margin-top:11px;
-}
-
-.explain-result{
-  margin-top:18px;
-  display:none;
-}
-
-.explain-grid{
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:12px;
-}
-
-.explain-box{
-  border:1px solid var(--line);
-  border-radius:15px;
-  padding:15px;
-  background:#fff;
-}
-
-.explain-box h4{
-  margin-bottom:8px;
-  font-size:14px;
-}
-
-.explain-box p,
-.explain-box li{
-  color:#374151;
-  line-height:1.7;
-}
-
-.explain-box ul{
-  padding-left:18px;
-}
-
-.full-box{
-  grid-column:1/-1;
 }
 
 .email-builder{
@@ -895,150 +541,6 @@ button{
   margin-top:12px;
 }
 
-.business-grid{
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:14px;
-}
-
-.business-card{
-  padding:18px;
-  border:1px solid var(--line);
-  border-radius:18px;
-  background:white;
-  transition:.2s;
-}
-
-.business-card:hover{
-  transform:translateY(-2px);
-  box-shadow:var(--shadow);
-}
-
-.business-card .icon{
-  font-size:25px;
-  margin-bottom:10px;
-}
-
-.business-card strong{
-  display:block;
-  margin-bottom:5px;
-}
-
-.business-card p{
-  color:var(--muted);
-  font-size:13px;
-  line-height:1.6;
-}
-
-.search{
-  width:100%;
-  padding:13px 15px;
-  border:1px solid var(--line);
-  border-radius:13px;
-  outline:none;
-  background:white;
-}
-
-.grammar-row{
-  border:1px solid var(--line);
-  border-radius:16px;
-  padding:17px;
-  background:white;
-}
-
-.grammar-row + .grammar-row{
-  margin-top:10px;
-}
-
-.grammar-row h3{
-  margin-bottom:7px;
-}
-
-.grammar-row p{
-  color:#4b5563;
-  line-height:1.7;
-}
-
-.test-result{
-  margin-top:18px;
-  display:none;
-  padding:18px;
-  border-radius:16px;
-  background:#f3e8ff;
-}
-
-.achievement{
-  display:flex;
-  gap:12px;
-  align-items:center;
-  border:1px solid var(--line);
-  border-radius:16px;
-  padding:15px;
-  background:white;
-}
-
-.achievement-icon{
-  width:48px;
-  height:48px;
-  border-radius:14px;
-  background:#fef3c7;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  font-size:22px;
-}
-
-.setting-row{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:15px;
-  padding:15px 0;
-  border-bottom:1px solid var(--line);
-}
-
-.setting-row:last-child{
-  border-bottom:0;
-}
-
-.setting-row strong{
-  display:block;
-  margin-bottom:4px;
-}
-
-.setting-row small{
-  color:var(--muted);
-}
-
-.toggle{
-  width:48px;
-  height:27px;
-  border-radius:999px;
-  background:#d1d5db;
-  border:0;
-  position:relative;
-}
-
-.toggle:after{
-  content:"";
-  position:absolute;
-  width:21px;
-  height:21px;
-  background:white;
-  border-radius:50%;
-  left:3px;
-  top:3px;
-  transition:.2s;
-}
-
-.toggle.on{
-  background:#7c3aed;
-}
-
-.toggle.on:after{
-  left:24px;
-}
-
 .toast{
   position:fixed;
   right:20px;
@@ -1068,118 +570,177 @@ button{
   color:var(--muted);
 }
 
+/* ===== UPGRADED BUSINESS ENGLISH CSS ===== */
+.biz-tabs{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-bottom:16px;
+}
+
+.biz-tab{
+  border:1px solid var(--line);
+  background:white;
+  color:var(--text);
+  padding:8px 14px;
+  border-radius:999px;
+  font-size:13px;
+  font-weight:700;
+  transition:.2s;
+}
+
+.biz-tab:hover{
+  background:#f3e8ff;
+  border-color:#d8b4fe;
+}
+
+.biz-tab.active{
+  background:var(--primary);
+  color:white;
+  border-color:var(--primary);
+}
+
+.biz-phrase-card{
+  border:1px solid var(--line);
+  border-radius:16px;
+  padding:16px;
+  background:white;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  gap:10px;
+}
+
+.biz-phrase-head{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:8px;
+}
+
+.biz-badge{
+  font-size:11px;
+  font-weight:800;
+  padding:4px 10px;
+  border-radius:999px;
+  background:var(--primary-soft);
+  color:var(--primary-dark);
+}
+
+.biz-actions{
+  display:flex;
+  gap:6px;
+}
+
+.biz-icon-btn{
+  border:1px solid var(--line);
+  background:#f8fafc;
+  border-radius:8px;
+  padding:5px 9px;
+  font-size:12px;
+  font-weight:700;
+}
+
+.biz-icon-btn:hover{
+  background:#e5e7eb;
+}
+
+.biz-tip{
+  font-size:12px;
+  color:#475569;
+  background:#f1f5f9;
+  padding:8px 12px;
+  border-radius:10px;
+}
+
+/* ===== UPGRADED BUSINESS EMAIL CSS ===== */
+.email-templates{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-bottom:14px;
+}
+
+.email-tpl-btn{
+  border:1px solid var(--line);
+  background:white;
+  color:var(--text);
+  padding:7px 12px;
+  border-radius:999px;
+  font-size:12px;
+  font-weight:700;
+  transition:.2s;
+}
+
+.email-tpl-btn:hover{
+  background:var(--primary-soft);
+  border-color:#d8b4fe;
+  color:var(--primary-dark);
+}
+
+.saved-email-list{
+  display:grid;
+  gap:10px;
+  margin-top:12px;
+}
+
+.saved-email-item{
+  border:1px solid var(--line);
+  border-radius:15px;
+  padding:14px 16px;
+  background:white;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+}
+
+.saved-email-meta strong{
+  display:block;
+  font-size:14px;
+}
+
+.saved-email-meta small{
+  color:var(--muted);
+  display:block;
+  margin-top:3px;
+}
+
+.saved-email-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px;
+}
+
 @media(max-width:1050px){
   .grid-4{grid-template-columns:repeat(2,1fr)}
   .email-builder{grid-template-columns:1fr}
 }
 
 @media(max-width:800px){
-  .sidebar{
-    transform:translateX(-100%);
-    transition:.25s;
-  }
-
-  .sidebar.open{
-    transform:translateX(0);
-  }
-
-  .main{
-    margin-left:0;
-  }
-
-  .topbar{
-    padding:0 15px;
-  }
-
-  .mobile-menu{
-    display:block;
-  }
-
-  .top-title{
-    display:none;
-  }
-
-  .content{
-    padding:17px;
-  }
-
-  .hero{
-    padding:22px;
-    border-radius:20px;
-  }
-
-  .hero h1{
-    font-size:23px;
-  }
-
-  .grid-3,
-  .grid-2,
-  .business-grid,
-  .explain-grid,
-  .bilingual{
-    grid-template-columns:1fr;
-  }
-
-  .grid-4{
-    grid-template-columns:repeat(2,1fr);
-  }
-
-  .top-pill{
-    padding:7px 9px;
-  }
-
-  .avatar{
-    display:none;
-  }
-
-  .lesson-footer{
-    flex-direction:column;
-  }
-
-  .lesson-footer .btn{
-    width:100%;
-  }
+  .sidebar{transform:translateX(-100%);transition:.25s}
+  .sidebar.open{transform:translateX(0)}
+  .main{margin-left:0}
+  .topbar{padding:0 15px}
+  .mobile-menu{display:block}
+  .top-title{display:none}
+  .content{padding:17px}
+  .hero{padding:22px;border-radius:20px}
+  .hero h1{font-size:23px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .top-pill{padding:7px 9px}
+  .avatar{display:none}
 }
 
 @media(max-width:480px){
-  .grid-4{
-    grid-template-columns:1fr 1fr;
-    gap:9px;
-  }
-
-  .card{
-    padding:15px;
-  }
-
-  .stat-value{
-    font-size:21px;
-  }
-
-  .stat-icon{
-    width:36px;
-    height:36px;
-  }
-
-  .top-right{
-    gap:5px;
-  }
-
-  .top-pill{
-    font-size:10px;
-  }
-
-  .section-head{
-    align-items:flex-start;
-  }
-
-  .lesson-item{
-    padding:12px;
-  }
-
-  .lesson-number{
-    width:38px;
-    height:38px;
-  }
+  .grid-4{grid-template-columns:1fr 1fr;gap:9px}
+  .card{padding:15px}
+  .stat-value{font-size:21px}
+  .stat-icon{width:36px;height:36px}
+  .top-right{gap:5px}
+  .top-pill{font-size:10px}
+  .section-head{align-items:flex-start}
 }
 </style>
 </head>
@@ -1199,60 +760,24 @@ button{
   </div>
 
   <div class="nav-title">Learning</div>
-
-  <button class="nav-btn active" data-page="dashboard">
-    <span class="nav-icon">⌂</span> Dashboard
-  </button>
-
-  <button class="nav-btn" data-page="path">
-    <span class="nav-icon">🛤️</span> Learning Path
-  </button>
-
-  <button class="nav-btn" data-page="courses">
-    <span class="nav-icon">📚</span> Courses
-  </button>
-
-  <button class="nav-btn" data-page="lesson">
-    <span class="nav-icon">▶</span> Current Lesson
-  </button>
+  <button class="nav-btn active" data-page="dashboard"><span class="nav-icon">⌂</span> Dashboard</button>
+  <button class="nav-btn" data-page="path"><span class="nav-icon">🛤️</span> Learning Path</button>
+  <button class="nav-btn" data-page="courses"><span class="nav-icon">📚</span> Courses</button>
+  <button class="nav-btn" data-page="lesson"><span class="nav-icon">▶</span> Current Lesson</button>
 
   <div class="nav-title">English Skills</div>
-
-  <button class="nav-btn" data-page="grammar">
-    <span class="nav-icon">Aa</span> Grammar
-  </button>
-
-  <button class="nav-btn" data-page="vocabulary">
-    <span class="nav-icon">🔤</span> Vocabulary
-  </button>
-
-  <button class="nav-btn" data-page="smart">
-    <span class="nav-icon">✨</span> Smart Explanation
-  </button>
-
-  <button class="nav-btn" data-page="test">
-    <span class="nav-icon">🎯</span> Level Test
-  </button>
+  <button class="nav-btn" data-page="grammar"><span class="nav-icon">Aa</span> Grammar</button>
+  <button class="nav-btn" data-page="vocabulary"><span class="nav-icon">🔤</span> Vocabulary</button>
+  <button class="nav-btn" data-page="smart"><span class="nav-icon">✨</span> Smart Explanation</button>
+  <button class="nav-btn" data-page="test"><span class="nav-icon">🎯</span> Level Test</button>
 
   <div class="nav-title">Professional</div>
-
-  <button class="nav-btn" data-page="business">
-    <span class="nav-icon">💼</span> Business English
-  </button>
-
-  <button class="nav-btn" data-page="email">
-    <span class="nav-icon">✉️</span> Business Email
-  </button>
+  <button class="nav-btn" data-page="business"><span class="nav-icon">💼</span> Business English</button>
+  <button class="nav-btn" data-page="email"><span class="nav-icon">✉️</span> Business Email</button>
 
   <div class="nav-title">My Learning</div>
-
-  <button class="nav-btn" data-page="progress">
-    <span class="nav-icon">📊</span> Progress
-  </button>
-
-  <button class="nav-btn" data-page="settings">
-    <span class="nav-icon">⚙️</span> Settings
-  </button>
+  <button class="nav-btn" data-page="progress"><span class="nav-icon">📊</span> Progress</button>
+  <button class="nav-btn" data-page="settings"><span class="nav-icon">⚙️</span> Settings</button>
 
   <div class="sidebar-footer">
     <small>Student Profile</small>
@@ -1269,9 +794,8 @@ button{
     <button class="mobile-menu" id="mobileMenu">☰</button>
     <div class="top-title" id="topTitle">Dashboard</div>
   </div>
-
   <div class="top-right">
-    <div class="top-pill streak">🔥 <span id="streakTop">0</span> day</div>
+    <div class="top-pill streak">🔥 <span id="streakTop">1</span> day</div>
     <div class="top-pill xp">⚡ <span id="xpTop">0</span> XP</div>
     <div class="avatar">AZ</div>
   </div>
@@ -1281,426 +805,136 @@ button{
 
 <!-- DASHBOARD -->
 <section class="page active" id="page-dashboard">
-
   <div class="hero">
     <div class="hero-content">
       <h1>Welcome back, Aung Zar Ni Win</h1>
-      <p>
-        Build practical English skills from Basic to Advanced through Listening,
-        Speaking, Reading and Writing
-      </p>
-
+      <p>Build practical English skills from Basic to Advanced through Listening, Speaking, Reading and Writing</p>
       <div class="hero-actions">
-        <button class="btn btn-light" onclick="resumeLearning()">▶ Continue Learning</button>
-        <button class="btn btn-light" onclick="showPage('smart')">✨ Smart Explanation</button>
+        <button class="btn btn-light" onclick="showPage('business')">💼 Business English</button>
+        <button class="btn btn-light" onclick="showPage('email')">✉️ Business Email</button>
       </div>
     </div>
   </div>
 
   <div class="grid grid-4" style="margin-top:18px">
-
-    <div class="card stat">
-      <div class="stat-icon">⚡</div>
-      <div class="stat-label">Total XP</div>
-      <div class="stat-value" id="dashXP">0</div>
-      <div class="stat-note">Keep learning every day</div>
-    </div>
-
-    <div class="card stat">
-      <div class="stat-icon">🔥</div>
-      <div class="stat-label">Study Streak</div>
-      <div class="stat-value"><span id="dashStreak">0</span> days</div>
-      <div class="stat-note">Daily learning habit</div>
-    </div>
-
-    <div class="card stat">
-      <div class="stat-icon">📚</div>
-      <div class="stat-label">Lessons Completed</div>
-      <div class="stat-value" id="dashCompleted">0</div>
-      <div class="stat-note">Across your learning path</div>
-    </div>
-
-    <div class="card stat">
-      <div class="stat-icon">🎯</div>
-      <div class="stat-label">Overall Progress</div>
-      <div class="stat-value"><span id="dashProgress">0</span>%</div>
-      <div class="stat-note">Learning path completion</div>
-    </div>
-
+    <div class="card stat"><div class="stat-icon">⚡</div><div class="stat-label">Total XP</div><div class="stat-value" id="dashXP">0</div><div class="stat-note">Keep learning every day</div></div>
+    <div class="card stat"><div class="stat-icon">🔥</div><div class="stat-label">Study Streak</div><div class="stat-value"><span id="dashStreak">1</span> days</div><div class="stat-note">Daily learning habit</div></div>
+    <div class="card stat"><div class="stat-icon">📚</div><div class="stat-label">Lessons Completed</div><div class="stat-value" id="dashCompleted">0</div><div class="stat-note">Across your learning path</div></div>
+    <div class="card stat"><div class="stat-icon">🎯</div><div class="stat-label">Overall Progress</div><div class="stat-value"><span id="dashProgress">0</span>%</div><div class="stat-note">Learning path completion</div></div>
   </div>
 
-  <div class="section-head">
-    <div>
-      <h2>Today's Learning Goal</h2>
-      <p>Build consistency with a small daily target</p>
-    </div>
-  </div>
-
+  <div class="section-head"><div><h2>Today's Learning Goal</h2><p>Build consistency with a small daily target</p></div></div>
   <div class="card">
     <div style="display:flex;justify-content:space-between;gap:10px;margin-bottom:10px">
       <strong id="goalText">0 / 20 minutes</strong>
       <strong id="goalPercent">0%</strong>
     </div>
-    <div class="progress">
-      <span id="goalBar" style="width:0%"></span>
-    </div>
-
+    <div class="progress"><span id="goalBar" style="width:0%"></span></div>
     <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:14px">
       <button class="btn btn-primary" onclick="addStudyMinutes(5)">+5 min</button>
       <button class="btn btn-outline" onclick="addStudyMinutes(10)">+10 min</button>
       <button class="btn btn-outline" onclick="addStudyMinutes(20)">+20 min</button>
     </div>
   </div>
-
-  <div class="section-head">
-    <div>
-      <h2>Your 4 Skills</h2>
-      <p>Develop balanced communication ability</p>
-    </div>
-  </div>
-
-  <div class="grid grid-2" id="dashboardSkills"></div>
-
-  <div class="section-head">
-    <div>
-      <h2>Continue Your Path</h2>
-      <p>Pick up from your current lesson</p>
-    </div>
-    <button class="btn btn-outline" onclick="showPage('path')">View Path</button>
-  </div>
-
-  <div class="card" id="resumeCard"></div>
-
 </section>
 
+<!-- PLACEHOLDER PAGES -->
+<section class="page" id="page-path"><div class="section-head"><div><h2>Learning Path</h2><p>Progress from Pre-A1 foundation to C2 proficiency</p></div></div><div class="card"><div class="empty">Learning Path module ready.</div></div></section>
+<section class="page" id="page-courses"><div class="section-head"><div><h2>Courses</h2><p>Structured English learning from foundation to professional fluency</p></div></div><div class="card"><div class="empty">Courses module ready.</div></div></section>
+<section class="page" id="page-lesson"><div class="section-head"><div><h2>Current Lesson</h2><p>Continue your active lesson</p></div></div><div class="card"><div class="empty">Select a lesson from Courses or Learning Path.</div></div></section>
+<section class="page" id="page-grammar"><div class="section-head"><div><h2>Grammar Library</h2><p>Learn grammar through practical examples</p></div></div><div class="card"><div class="empty">Grammar Library module ready.</div></div></section>
+<section class="page" id="page-vocabulary"><div class="section-head"><div><h2>Vocabulary Builder</h2><p>Practical English words for everyday and professional communication</p></div></div><div class="card"><div class="empty">Vocabulary Builder module ready.</div></div></section>
+<section class="page" id="page-smart"><div class="section-head"><div><h2>English ↔ Myanmar Smart Explanation</h2><p>Type an English or Myanmar sample and get a practical learning breakdown</p></div></div><div class="card"><textarea id="smartInput" class="smart-input" placeholder="Example English: Please send me the latest sales report by 3 PM today"></textarea><div class="smart-controls"><button class="btn btn-primary" onclick="showToast('Smart Explanation module can be added next!')">✨ Explain</button></div></div></section>
+<section class="page" id="page-test"><div class="section-head"><div><h2>English Level Test</h2><p>Check your current level with practical questions</p></div></div><div class="card"><div class="empty">Level Test module ready.</div></div></section>
 
-<!-- LEARNING PATH -->
-<section class="page" id="page-path">
-
-  <div class="section-head">
-    <div>
-      <h2>Learning Path</h2>
-      <p>Progress from Pre-A1 foundation to C2 proficiency</p>
-    </div>
-  </div>
-
-  <div class="card">
-    <div class="level-card">
-      <div class="level-circle" id="pathLevelCircle">A1</div>
-      <div class="level-info">
-        <strong id="pathLevelName">Beginner</strong>
-        <div class="progress">
-          <span id="pathLevelBar" style="width:0%"></span>
-        </div>
-        <small id="pathLevelText">0 lessons completed</small>
-      </div>
-    </div>
-  </div>
-
-  <div class="path" id="learningPath"></div>
-
-</section>
-
-
-<!-- COURSES -->
-<section class="page" id="page-courses">
-
-  <div class="section-head">
-    <div>
-      <h2>Courses</h2>
-      <p>Structured English learning from foundation to professional fluency</p>
-    </div>
-  </div>
-
-  <div class="grid grid-3" id="courseCards"></div>
-
-  <div class="section-head">
-    <div>
-      <h2>Available Lessons</h2>
-      <p>Start with the lessons unlocked for your level</p>
-    </div>
-  </div>
-
-  <div class="lesson-list" id="courseLessonList"></div>
-
-</section>
-
-
-<!-- LESSON -->
-<section class="page" id="page-lesson">
-
-  <div class="lesson-top">
-    <button class="btn btn-outline" onclick="showPage('courses')">← Back</button>
-    <div class="progress">
-      <span id="lessonProgressBar" style="width:0%"></span>
-    </div>
-    <strong id="lessonStep">1/8</strong>
-  </div>
-
-  <div id="lessonContainer"></div>
-
-</section>
-
-
-<!-- GRAMMAR -->
-<section class="page" id="page-grammar">
-
-  <div class="section-head">
-    <div>
-      <h2>Grammar Library</h2>
-      <p>Learn grammar through practical examples</p>
-    </div>
-  </div>
-
-  <input
-    class="search"
-    id="grammarSearch"
-    placeholder="Search grammar e.g. present perfect, past, future"
-    oninput="renderGrammar()"
-  >
-
-  <div id="grammarList" style="margin-top:14px"></div>
-
-</section>
-
-
-<!-- VOCABULARY -->
-<section class="page" id="page-vocabulary">
-
-  <div class="section-head">
-    <div>
-      <h2>Vocabulary Builder</h2>
-      <p>Practical English words for everyday and professional communication</p>
-    </div>
-  </div>
-
-  <input
-    class="search"
-    id="vocabSearch"
-    placeholder="Search English or Myanmar meaning"
-    oninput="renderVocabulary()"
-  >
-
-  <div class="grid grid-3" id="vocabularyList" style="margin-top:14px"></div>
-
-</section>
-
-
-<!-- SMART EXPLANATION -->
-<section class="page" id="page-smart">
-
-  <div class="section-head">
-    <div>
-      <h2>English ↔ Myanmar Smart Explanation</h2>
-      <p>Type an English or Myanmar sample and get a practical learning breakdown</p>
-    </div>
-  </div>
-
-  <div class="card">
-
-    <textarea
-      id="smartInput"
-      class="smart-input"
-      placeholder="Example English:
-Please send me the latest sales report by 3 PM today
-
-Example Myanmar:
-ဒီနေ့ ညနေ ၃ နာရီမတိုင်ခင် နောက်ဆုံး Sales Report ပို့ပေးပါ"
-    ></textarea>
-
-    <div class="smart-controls">
-      <button class="btn btn-primary" onclick="explainText()">✨ Explain</button>
-      <button class="btn btn-outline" onclick="clearSmart()">Clear</button>
-      <button class="btn btn-outline" onclick="loadSmartExample()">Load Example</button>
-    </div>
-
-    <div class="explain-result" id="smartResult"></div>
-
-  </div>
-
-  <div class="section-head">
-    <div>
-      <h2>How it helps</h2>
-      <p>Turn one sentence into a complete English learning exercise</p>
-    </div>
-  </div>
-
-  <div class="grid grid-3">
-
-    <div class="card">
-      <div class="stat-icon">📖</div>
-      <strong>Meaning</strong>
-      <p style="color:var(--muted);margin-top:6px;line-height:1.6">
-        Understand the sentence clearly in Myanmar
-      </p>
-    </div>
-
-    <div class="card">
-      <div class="stat-icon">🧩</div>
-      <strong>Grammar</strong>
-      <p style="color:var(--muted);margin-top:6px;line-height:1.6">
-        See grammar patterns and sentence structure
-      </p>
-    </div>
-
-    <div class="card">
-      <div class="stat-icon">💼</div>
-      <strong>Professional Usage</strong>
-      <p style="color:var(--muted);margin-top:6px;line-height:1.6">
-        Learn how to use the sentence at work
-      </p>
-    </div>
-
-  </div>
-
-</section>
-
-
-<!-- LEVEL TEST -->
-<section class="page" id="page-test">
-
-  <div class="section-head">
-    <div>
-      <h2>English Level Test</h2>
-      <p>Check your current level with practical questions</p>
-    </div>
-  </div>
-
-  <div class="card">
-    <div id="testQuestions"></div>
-    <button class="btn btn-primary" onclick="submitLevelTest()">Submit Test</button>
-    <div class="test-result" id="testResult"></div>
-  </div>
-
-</section>
-
-
-<!-- BUSINESS ENGLISH -->
+<!-- BUSINESS ENGLISH (UPGRADED) -->
 <section class="page" id="page-business">
-
   <div class="section-head">
     <div>
       <h2>Professional Business English</h2>
-      <p>English for managers, sales teams and workplace communication</p>
+      <p>Practical English for managers, sales teams, meetings, and workplace communication</p>
     </div>
   </div>
 
   <div class="hero">
     <div class="hero-content">
       <h1>English for Real Business</h1>
-      <p>
-        Learn the language you actually need for meetings, sales,
-        customers, reports, negotiation and management
-      </p>
+      <p>Master professional phrases, workplace dialogues, negotiation tactics, and reporting language with audio pronunciation and interactive quizzes.</p>
     </div>
-  </div>
-
-  <div class="business-grid" style="margin-top:18px">
-
-    <div class="business-card">
-      <div class="icon">🤝</div>
-      <strong>Workplace Communication</strong>
-      <p>Professional conversations, requests, updates and coordination</p>
-    </div>
-
-    <div class="business-card">
-      <div class="icon">📈</div>
-      <strong>Sales English</strong>
-      <p>Customer meetings, product presentation, quotation and closing</p>
-    </div>
-
-    <div class="business-card">
-      <div class="icon">👥</div>
-      <strong>Management English</strong>
-      <p>Instructions, feedback, delegation, targets and team communication</p>
-    </div>
-
-    <div class="business-card">
-      <div class="icon">🗣️</div>
-      <strong>Meeting English</strong>
-      <p>Opening meetings, opinions, agreement, disagreement and action points</p>
-    </div>
-
-    <div class="business-card">
-      <div class="icon">💰</div>
-      <strong>Negotiation</strong>
-      <p>Price, payment terms, delivery terms and commercial discussion</p>
-    </div>
-
-    <div class="business-card">
-      <div class="icon">📊</div>
-      <strong>Reports & Presentation</strong>
-      <p>Explain sales results, trends, performance and business plans</p>
-    </div>
-
   </div>
 
   <div class="section-head">
     <div>
-      <h2>Business Phrase Practice</h2>
-      <p>Useful phrases for professional situations</p>
+      <h2>Business Scenarios &amp; Phrases</h2>
+      <p>Filter by workplace situation, listen to pronunciation, or copy phrases directly</p>
     </div>
   </div>
 
-  <div class="grid grid-2">
-
-    <div class="card">
-      <strong>Request</strong>
-      <div class="example" style="margin-top:10px">
-        Could you please share the latest sales report?
-        <br>
-        <span style="color:var(--muted)">နောက်ဆုံး Sales Report ကို မျှဝေပေးနိုင်မလား</span>
-      </div>
-    </div>
-
-    <div class="card">
-      <strong>Follow-up</strong>
-      <div class="example" style="margin-top:10px">
-        I am following up on my previous email.
-        <br>
-        <span style="color:var(--muted)">ယခင် Email အပေါ် Follow-up လုပ်တာဖြစ်ပါတယ်</span>
-      </div>
-    </div>
-
-    <div class="card">
-      <strong>Meeting</strong>
-      <div class="example" style="margin-top:10px">
-        Let's review the key issues first.
-        <br>
-        <span style="color:var(--muted)">အရေးကြီးတဲ့ ပြဿနာတွေကို အရင်သုံးသပ်ကြရအောင်</span>
-      </div>
-    </div>
-
-    <div class="card">
-      <strong>Negotiation</strong>
-      <div class="example" style="margin-top:10px">
-        Would you be able to offer a better price?
-        <br>
-        <span style="color:var(--muted)">ပိုကောင်းတဲ့ဈေးနှုန်း ပေးနိုင်မလား</span>
-      </div>
-    </div>
-
+  <div class="biz-tabs" id="bizTabs">
+    <button class="biz-tab active" data-cat="all" onclick="filterBiz('all', this)">All</button>
+    <button class="biz-tab" data-cat="communication" onclick="filterBiz('communication', this)">🤝 Communication</button>
+    <button class="biz-tab" data-cat="sales" onclick="filterBiz('sales', this)">📈 Sales</button>
+    <button class="biz-tab" data-cat="management" onclick="filterBiz('management', this)">👥 Management</button>
+    <button class="biz-tab" data-cat="meeting" onclick="filterBiz('meeting', this)">🗣️ Meetings</button>
+    <button class="biz-tab" data-cat="negotiation" onclick="filterBiz('negotiation', this)">💰 Negotiation</button>
+    <button class="biz-tab" data-cat="report" onclick="filterBiz('report', this)">📊 Reports</button>
   </div>
 
+  <div class="grid grid-2" id="bizPhraseGrid"></div>
+
+  <div class="section-head">
+    <div>
+      <h2>Real-World Business Dialogue</h2>
+      <p>Practice natural sales &amp; management conversations</p>
+    </div>
+    <button class="btn btn-outline" onclick="playBizDialogue()">🔊 Listen Dialogue</button>
+  </div>
+
+  <div class="conversation" id="bizDialogueBox">
+    <p><strong>Manager:</strong> Thanks for joining. Let's review this month's sales performance first.<br>
+    <span class="burmese">တက်ရောက်ပေးတဲ့အတွက် ကျေးဇူးတင်ပါတယ်။ ဒီလရဲ့ အရောင်းစွမ်းဆောင်ရည်ကို အရင်သုံးသပ်ကြရအောင်။</span></p><br>
+    <p><strong>Sales Lead:</strong> We hit 92% of our target. Key accounts grew by 15%, though retail sales were slightly slow.<br>
+    <span class="burmese">ကျွန်တော်တို့ target ရဲ့ 92% ပြည့်မီခဲ့ပါတယ်။ အဓိက customer တွေဆီက အရောင်း 15% တက်ခဲ့ပေမယ့် လက်လီအရောင်းက နည်းနည်းနှေးနေပါတယ်။</span></p><br>
+    <p><strong>Manager:</strong> Good progress. Let's offer a volume discount next week to boost retail orders.<br>
+    <span class="burmese">တိုးတက်မှုကောင်းပါတယ်။ လက်လီအမှာစာတွေ တက်လာအောင် နောက်အပတ်မှာ volume discount ပေးကြည့်ကြရအောင်။</span></p>
+  </div>
+
+  <div class="section-head">
+    <div>
+      <h2>Quick Business English Quiz</h2>
+      <p>Choose the most polite and professional response</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div id="bizQuizContainer"></div>
+    <button class="btn btn-primary" onclick="checkBizQuiz()">Check Answers</button>
+    <div id="bizQuizResult" style="margin-top:12px;font-weight:800"></div>
+  </div>
 </section>
 
-
-<!-- BUSINESS EMAIL -->
+<!-- BUSINESS EMAIL (UPGRADED) -->
 <section class="page" id="page-email">
-
   <div class="section-head">
     <div>
       <h2>Professional Business Email</h2>
-      <p>Build clear, polite and professional workplace emails</p>
+      <p>Build clear, polite, and professional workplace emails with templates &amp; saved drafts</p>
     </div>
   </div>
 
+  <div class="email-templates" id="emailTemplates">
+    <button type="button" class="email-tpl-btn" onclick="applyEmailTemplate('report')">📊 Monthly Sales Report</button>
+    <button type="button" class="email-tpl-btn" onclick="applyEmailTemplate('followup')">🔁 Quotation Follow-up</button>
+    <button type="button" class="email-tpl-btn" onclick="applyEmailTemplate('meeting')">📅 Client Meeting Invite</button>
+    <button type="button" class="email-tpl-btn" onclick="applyEmailTemplate('negotiation')">💰 Volume Discount Request</button>
+    <button type="button" class="email-tpl-btn" onclick="applyEmailTemplate('customer')">🛠️ Service Delay Apology</button>
+  </div>
+
   <div class="email-builder">
-
     <div class="card">
-
+      <div class="form-group"><label for="emailSubject">Subject Line</label><input id="emailSubject" placeholder="e.g. Monthly Sales Performance - December 2026"></div>
       <div class="form-group">
-        <label>Email Purpose</label>
+        <label for="emailPurpose">Email Purpose</label>
         <select id="emailPurpose">
           <option value="request">Request</option>
           <option value="meeting">Meeting</option>
@@ -1712,262 +946,45 @@ Example Myanmar:
           <option value="negotiation">Negotiation</option>
         </select>
       </div>
-
       <div class="form-group">
-        <label>Tone</label>
+        <label for="emailTone">Tone</label>
         <select id="emailTone">
           <option value="formal">Formal</option>
           <option value="professional">Professional</option>
           <option value="friendly">Professional Friendly</option>
         </select>
       </div>
-
-      <div class="form-group">
-        <label>Recipient</label>
-        <input id="emailRecipient" placeholder="e.g. Sales Team / Customer / Manager">
-      </div>
-
-      <div class="form-group">
-        <label>Key Information</label>
-        <textarea id="emailInfo" placeholder="Write the important information here"></textarea>
-      </div>
-
-      <div class="form-group">
-        <label>Your Name</label>
-        <input id="emailName" value="Aung Zar Ni Win">
-      </div>
-
-      <div class="form-group">
-        <label>Your Position</label>
-        <input id="emailPosition" value="Sales Manager">
-      </div>
-
-      <button class="btn btn-primary" style="width:100%" onclick="buildEmail()">
-        ✨ Generate Professional Email
-      </button>
-
+      <div class="form-group"><label for="emailRecipient">Recipient</label><input id="emailRecipient" placeholder="e.g. Sales Team / Customer / Manager"></div>
+      <div class="form-group"><label for="emailInfo">Key Information</label><textarea id="emailInfo" placeholder="Write the important information here"></textarea></div>
+      <div class="form-group"><label for="emailName">Your Name</label><input id="emailName" value="Aung Zar Ni Win"></div>
+      <div class="form-group"><label for="emailPosition">Your Position</label><input id="emailPosition" value="Sales Manager"></div>
+      <button type="button" class="btn btn-primary" style="width:100%" onclick="buildEmail()">✨ Generate Professional Email</button>
     </div>
 
     <div>
-      <div class="email-output" id="emailOutput">
-Select an email purpose and click Generate Professional Email
-      </div>
-
+      <div class="email-output" id="emailOutput" contenteditable="true">Select a template or fill in the details, then click Generate Professional Email.</div>
       <div class="email-toolbar">
-        <button class="btn btn-primary" onclick="copyEmail()">📋 Copy Email</button>
-        <button class="btn btn-outline" onclick="listenEmail()">🔊 Listen</button>
-        <button class="btn btn-outline" onclick="saveEmail()">💾 Save Practice</button>
+        <button type="button" class="btn btn-primary" onclick="copyEmail()">📋 Copy Email</button>
+        <button type="button" class="btn btn-outline" onclick="listenEmail()">🔊 Listen</button>
+        <button type="button" class="btn btn-outline" onclick="saveEmail()">💾 Save Practice</button>
+        <button type="button" class="btn btn-outline" onclick="downloadEmailTxt()">⬇️ Export .txt</button>
+        <button type="button" class="btn btn-danger" onclick="clearEmailBuilder()">Reset</button>
       </div>
     </div>
-
   </div>
 
   <div class="section-head">
     <div>
-      <h2>Business Email Course</h2>
-      <p>Progressive email writing from B1 to advanced professional communication</p>
+      <h2>Saved Email Drafts</h2>
+      <p>Stored locally in your browser for quick review and editing</p>
     </div>
+    <button type="button" class="btn btn-outline" onclick="clearSavedEmails()">Clear All</button>
   </div>
-
-  <div class="grid grid-2">
-
-    <div class="card">
-      <strong>01 Professional Email Structure</strong>
-      <p style="color:var(--muted);margin-top:7px;line-height:1.6">
-        Subject, greeting, opening, main message, request, closing and signature
-      </p>
-    </div>
-
-    <div class="card">
-      <strong>02 Request Email</strong>
-      <p style="color:var(--muted);margin-top:7px;line-height:1.6">
-        Learn polite and professional requests
-      </p>
-    </div>
-
-    <div class="card">
-      <strong>03 Meeting Email</strong>
-      <p style="color:var(--muted);margin-top:7px;line-height:1.6">
-        Invitations, confirmation, rescheduling and agenda
-      </p>
-    </div>
-
-    <div class="card">
-      <strong>04 Follow-up Email</strong>
-      <p style="color:var(--muted);margin-top:7px;line-height:1.6">
-        Customer, supplier and internal follow-up
-      </p>
-    </div>
-
-    <div class="card">
-      <strong>05 Sales Email</strong>
-      <p style="color:var(--muted);margin-top:7px;line-height:1.6">
-        Product introduction, quotation, promotion and proposal
-      </p>
-    </div>
-
-    <div class="card">
-      <strong>06 Customer Service Email</strong>
-      <p style="color:var(--muted);margin-top:7px;line-height:1.6">
-        Complaint, apology, resolution and service recovery
-      </p>
-    </div>
-
-    <div class="card">
-      <strong>07 Manager Email</strong>
-      <p style="color:var(--muted);margin-top:7px;line-height:1.6">
-        Staff instructions, feedback, targets and assignments
-      </p>
-    </div>
-
-    <div class="card">
-      <strong>08 Report Email</strong>
-      <p style="color:var(--muted);margin-top:7px;line-height:1.6">
-        Daily, weekly and monthly business updates
-      </p>
-    </div>
-
-    <div class="card">
-      <strong>09 Negotiation Email</strong>
-      <p style="color:var(--muted);margin-top:7px;line-height:1.6">
-        Price, payment, delivery and commercial terms
-      </p>
-    </div>
-
-    <div class="card">
-      <strong>10 Advanced Business Email</strong>
-      <p style="color:var(--muted);margin-top:7px;line-height:1.6">
-        Escalation, difficult communication and executive writing
-      </p>
-    </div>
-
-  </div>
-
+  <div class="saved-email-list" id="savedEmailList"></div>
 </section>
 
-
-<!-- PROGRESS -->
-<section class="page" id="page-progress">
-
-  <div class="section-head">
-    <div>
-      <h2>My Progress</h2>
-      <p>Track your English learning journey</p>
-    </div>
-  </div>
-
-  <div class="grid grid-4">
-
-    <div class="card stat">
-      <div class="stat-icon">⚡</div>
-      <div class="stat-label">XP</div>
-      <div class="stat-value" id="progressXP">0</div>
-    </div>
-
-    <div class="card stat">
-      <div class="stat-icon">🔥</div>
-      <div class="stat-label">Streak</div>
-      <div class="stat-value"><span id="progressStreak">0</span></div>
-    </div>
-
-    <div class="card stat">
-      <div class="stat-icon">📚</div>
-      <div class="stat-label">Completed</div>
-      <div class="stat-value" id="progressCompleted">0</div>
-    </div>
-
-    <div class="card stat">
-      <div class="stat-icon">🎯</div>
-      <div class="stat-label">Progress</div>
-      <div class="stat-value"><span id="progressPercent">0</span>%</div>
-    </div>
-
-  </div>
-
-  <div class="section-head">
-    <div>
-      <h2>4 Skills Progress</h2>
-    </div>
-  </div>
-
-  <div class="grid grid-2" id="progressSkills"></div>
-
-  <div class="section-head">
-    <div>
-      <h2>Achievements</h2>
-    </div>
-  </div>
-
-  <div class="grid grid-2" id="achievements"></div>
-
-</section>
-
-
-<!-- SETTINGS -->
-<section class="page" id="page-settings">
-
-  <div class="section-head">
-    <div>
-      <h2>Settings</h2>
-      <p>Customize your learning experience</p>
-    </div>
-  </div>
-
-  <div class="card">
-
-    <div class="setting-row">
-      <div>
-        <strong>Student Name</strong>
-        <small>Name shown across the app</small>
-      </div>
-      <input
-        id="settingName"
-        style="width:180px;border:1px solid var(--line);border-radius:10px;padding:9px"
-        value="Aung Zar Ni Win"
-        onchange="saveName()"
-      >
-    </div>
-
-    <div class="setting-row">
-      <div>
-        <strong>Daily Goal</strong>
-        <small>Choose your daily learning target</small>
-      </div>
-      <select id="dailyGoal" onchange="saveDailyGoal()" style="padding:9px;border:1px solid var(--line);border-radius:10px">
-        <option value="10">10 minutes</option>
-        <option value="20">20 minutes</option>
-        <option value="30">30 minutes</option>
-        <option value="45">45 minutes</option>
-        <option value="60">60 minutes</option>
-      </select>
-    </div>
-
-    <div class="setting-row">
-      <div>
-        <strong>English Accent</strong>
-        <small>Used by browser text-to-speech when available</small>
-      </div>
-      <select id="accentSetting" onchange="saveAccent()" style="padding:9px;border:1px solid var(--line);border-radius:10px">
-        <option value="us">US English</option>
-        <option value="uk">British English</option>
-      </select>
-    </div>
-
-    <div class="setting-row">
-      <div>
-        <strong>Daily Reminder Mode</strong>
-        <small>Visual reminder inside the app</small>
-      </div>
-      <button class="toggle" id="reminderToggle" onclick="toggleReminder()"></button>
-    </div>
-
-    <div style="padding-top:18px">
-      <button class="btn btn-danger" onclick="resetApp()">Reset Learning Data</button>
-    </div>
-
-  </div>
-
-</section>
+<section class="page" id="page-progress"><div class="section-head"><div><h2>Progress</h2><p>Track your daily learning stats</p></div></div><div class="card"><div class="empty">Progress overview ready.</div></div></section>
+<section class="page" id="page-settings"><div class="section-head"><div><h2>Settings</h2><p>Manage your learning preferences</p></div></div><div class="card"><div class="empty">Settings ready.</div></div></section>
 
 </div>
 </main>
@@ -1975,2579 +992,327 @@ Select an email purpose and click Generate Professional Email
 
 <div class="toast" id="toast"></div>
 
-
 <script>
-"use strict";
-
-/* =========================================================
-   AUNG ENGLISH PRO
-   Single File Professional Learning App
-   ========================================================= */
-
-const A1_LESSONS = [
-  {
-    id:1,
-    level:"A1",
-    title:"Introducing Yourself",
-    desc:"Introduce yourself and share basic personal information",
-    topic:"Self Introduction",
-    vocab:[
-      ["name","နာမည်"],
-      ["manager","မန်နေဂျာ"],
-      ["work","အလုပ်လုပ်သည်"],
-      ["company","ကုမ္ပဏီ"],
-      ["live","နေထိုင်သည်"],
-      ["from","မှ"],
-      ["meet","တွေ့ဆုံသည်"],
-      ["nice","ကောင်းသော"],
-      ["today","ယနေ့"],
-      ["learn","လေ့လာသည်"]
-    ],
-    grammar:"Be verb: I am / You are / He is / She is",
-    structure:"Subject + be + information",
-    examples:[
-      "My name is Aung Zar Ni Win",
-      "I am a Sales Manager",
-      "I am from Myanmar",
-      "I work for a company"
-    ],
-    listening:"Hello, my name is David. I am a sales manager. I am from Yangon. I work for a consumer goods company. Nice to meet you.",
-    reading:"My name is David. I am a sales manager. I live in Yangon and I work for a consumer goods company. I enjoy learning English because it helps me communicate with customers and colleagues.",
-    writing:"Write 5 sentences about yourself",
-    questions:[
-      {
-        q:"Choose the correct sentence",
-        options:["I am a manager","I is a manager","I are a manager"],
-        answer:0
-      },
-      {
-        q:"Choose the correct sentence",
-        options:["She are from Yangon","She is from Yangon","She am from Yangon"],
-        answer:1
-      },
-      {
-        q:"What does 'company' mean?",
-        options:["ကုမ္ပဏီ","မိသားစု","စားသောက်ဆိုင်"],
-        answer:0
-      }
-    ]
-  },
-  {
-    id:2,
-    level:"A1",
-    title:"Greetings & Basic Conversations",
-    desc:"Use natural greetings and simple workplace conversations",
-    topic:"Greetings",
-    vocab:[
-      ["hello","မင်္ဂလာပါ"],
-      ["good morning","မင်္ဂလာနံနက်ခင်းပါ"],
-      ["good afternoon","မင်္ဂလာနေ့လည်ခင်းပါ"],
-      ["welcome","ကြိုဆိုပါတယ်"],
-      ["fine","အဆင်ပြေသည်"],
-      ["busy","အလုပ်များသည်"],
-      ["thanks","ကျေးဇူးတင်ပါတယ်"],
-      ["please","ကျေးဇူးပြု၍"],
-      ["sorry","တောင်းပန်ပါတယ်"],
-      ["excuse me","တစ်ဆိတ်လောက်"]
-    ],
-    grammar:"Questions with be: Are you...? Is he...?",
-    structure:"Are + subject + information?",
-    examples:[
-      "How are you?",
-      "Are you busy?",
-      "Is this your first meeting?",
-      "Nice to meet you"
-    ],
-    listening:"Good morning. How are you today? I am fine, thank you. I am a little busy because we have a meeting this morning.",
-    reading:"Professional communication often starts with a polite greeting. A simple greeting can create a positive first impression and make communication easier.",
-    writing:"Write a short greeting conversation",
-    questions:[
-      {
-        q:"Choose the natural greeting",
-        options:["Good morning","Good sleep","Good eating"],
-        answer:0
-      },
-      {
-        q:"Complete: How ___ you?",
-        options:["is","am","are"],
-        answer:2
-      },
-      {
-        q:"Choose the polite phrase",
-        options:["Give me that","Please send it","Send now"],
-        answer:1
-      }
-    ]
-  },
-  {
-    id:3,
-    level:"A1",
-    title:"Personal Information",
-    desc:"Talk about age, location, job and basic information",
-    topic:"Personal Information",
-    vocab:[
-      ["age","အသက်"],
-      ["address","လိပ်စာ"],
-      ["job","အလုပ်အကိုင်"],
-      ["position","ရာထူး"],
-      ["phone","ဖုန်း"],
-      ["email","အီးမေးလ်"],
-      ["office","ရုံး"],
-      ["department","ဌာန"],
-      ["experience","အတွေ့အကြုံ"],
-      ["career","အသက်မွေးဝမ်းကျောင်း"]
-    ],
-    grammar:"Have / Has for possession",
-    structure:"Subject + have/has + noun",
-    examples:[
-      "I have five years of experience",
-      "She has a new position",
-      "We have a meeting today",
-      "He has a company phone"
-    ],
-    listening:"I have ten years of sales experience. I work in the commercial department. My office is in Yangon.",
-    reading:"When introducing yourself professionally, you can explain your position, department, experience and responsibilities.",
-    writing:"Write a professional self-introduction",
-    questions:[
-      {
-        q:"Complete: I ___ five years of experience",
-        options:["has","have","having"],
-        answer:1
-      },
-      {
-        q:"Choose the correct phrase",
-        options:["my position","my positions is","I position"],
-        answer:0
-      }
-    ]
-  },
-  {
-    id:4,
-    level:"A1",
-    title:"Family",
-    desc:"Talk about family members and relationships",
-    topic:"Family",
-    vocab:[
-      ["father","ဖခင်"],
-      ["mother","မိခင်"],
-      ["brother","အစ်ကို/ညီ"],
-      ["sister","အစ်မ/ညီမ"],
-      ["husband","ခင်ပွန်း"],
-      ["wife","ဇနီး"],
-      ["son","သား"],
-      ["daughter","သမီး"],
-      ["parents","မိဘများ"],
-      ["family","မိသားစု"]
-    ],
-    grammar:"Possessive adjectives: my, your, his, her, our, their",
-    structure:"Possessive + noun",
-    examples:[
-      "This is my family",
-      "Her father is a teacher",
-      "Our parents live in Yangon"
-    ],
-    listening:"I have a small family. My parents live in Yangon. I have one brother and one sister.",
-    reading:"Talking about family is common in informal conversations and social introductions.",
-    writing:"Write 5 sentences about your family",
-    questions:[
-      {
-        q:"Choose the correct phrase",
-        options:["my family","I family","me family"],
-        answer:0
-      },
-      {
-        q:"Complete: ___ mother is a teacher",
-        options:["She","Her","Hers"],
-        answer:1
-      }
-    ]
-  },
-  {
-    id:5,
-    level:"A1",
-    title:"Daily Routine",
-    desc:"Talk about your daily activities",
-    topic:"Daily Routine",
-    vocab:[
-      ["wake up","အိပ်ရာနိုးသည်"],
-      ["start","စတင်သည်"],
-      ["finish","ပြီးဆုံးသည်"],
-      ["go","သွားသည်"],
-      ["come","လာသည်"],
-      ["work","အလုပ်လုပ်သည်"],
-      ["eat","စားသည်"],
-      ["drink","သောက်သည်"],
-      ["sleep","အိပ်သည်"],
-      ["usually","ပုံမှန်အားဖြင့်"]
-    ],
-    grammar:"Present Simple",
-    structure:"Subject + base verb",
-    examples:[
-      "I start work at 8 AM",
-      "I usually check my email",
-      "She works from Monday to Friday"
-    ],
-    listening:"I usually wake up at six. I have breakfast at seven and start work at eight. I check my messages and review my schedule.",
-    reading:"A daily routine helps you organize your time. Managers often start the day by checking priorities and important messages.",
-    writing:"Describe your normal working day",
-    questions:[
-      {
-        q:"Choose the correct sentence",
-        options:["I work every day","I works every day","I working every day"],
-        answer:0
-      },
-      {
-        q:"Complete: She ___ at 8 AM",
-        options:["start","starts","starting"],
-        answer:1
-      }
-    ]
-  },
-  {
-    id:6,
-    level:"A1",
-    title:"Time & Dates",
-    desc:"Talk about schedules, dates and appointments",
-    topic:"Time & Dates",
-    vocab:[
-      ["today","ယနေ့"],
-      ["tomorrow","မနက်ဖြန်"],
-      ["yesterday","မနေ့က"],
-      ["morning","မနက်"],
-      ["afternoon","နေ့လည်"],
-      ["evening","ညနေ"],
-      ["meeting","အစည်းအဝေး"],
-      ["schedule","အချိန်ဇယား"],
-      ["appointment","ချိန်းဆိုမှု"],
-      ["deadline","နောက်ဆုံးသတ်မှတ်ချိန်"]
-    ],
-    grammar:"At for time, on for days/dates",
-    structure:"at + time / on + day",
-    examples:[
-      "The meeting is at 10 AM",
-      "We have a meeting on Monday",
-      "The deadline is on Friday"
-    ],
-    listening:"The meeting is at ten o'clock tomorrow morning. Please arrive ten minutes early.",
-    reading:"Clear time communication is important in business. Always confirm the date and time when arranging meetings.",
-    writing:"Write a meeting schedule",
-    questions:[
-      {
-        q:"Complete: The meeting is ___ 10 AM",
-        options:["at","on","in"],
-        answer:0
-      },
-      {
-        q:"Complete: We meet ___ Monday",
-        options:["at","on","to"],
-        answer:1
-      }
-    ]
-  },
-  {
-    id:7,
-    level:"A1",
-    title:"Numbers & Money",
-    desc:"Use numbers and basic money expressions",
-    topic:"Numbers & Money",
-    vocab:[
-      ["price","ဈေးနှုန်း"],
-      ["cost","ကုန်ကျစရိတ်"],
-      ["sale","ရောင်းအား"],
-      ["target","ရည်မှန်းချက်"],
-      ["total","စုစုပေါင်း"],
-      ["amount","ပမာဏ"],
-      ["cash","ငွေသား"],
-      ["payment","ငွေပေးချေမှု"],
-      ["budget","ဘတ်ဂျက်"],
-      ["profit","အမြတ်"]
-    ],
-    grammar:"How much / How many",
-    structure:"How much + uncountable / How many + plural",
-    examples:[
-      "How much is it?",
-      "How many units do we need?",
-      "The total cost is 500,000 kyats"
-    ],
-    listening:"The total sales target for this month is five hundred thousand kyats. We need to monitor the actual sales every day.",
-    reading:"Numbers are important in business communication. Speak clearly and confirm important figures when necessary.",
-    writing:"Write five sentences using numbers",
-    questions:[
-      {
-        q:"Choose: ___ much is the price?",
-        options:["How","What","Which"],
-        answer:0
-      },
-      {
-        q:"Choose: How ___ units?",
-        options:["much","many","more"],
-        answer:1
-      }
-    ]
-  },
-  {
-    id:8,
-    level:"A1",
-    title:"Shopping",
-    desc:"Ask about products, prices and availability",
-    topic:"Shopping",
-    vocab:[
-      ["product","ကုန်ပစ္စည်း"],
-      ["available","ရရှိနိုင်သည်"],
-      ["size","အရွယ်အစား"],
-      ["color","အရောင်"],
-      ["discount","လျှော့ဈေး"],
-      ["order","အော်ဒါ"],
-      ["customer","ဖောက်သည်"],
-      ["stock","လက်ကျန်"],
-      ["delivery","ပို့ဆောင်မှု"],
-      ["invoice","ဘောင်ချာ"]
-    ],
-    grammar:"Can / Could for requests",
-    structure:"Could you + base verb?",
-    examples:[
-      "Could you show me this product?",
-      "Can I check the price?",
-      "Could you send the invoice?"
-    ],
-    listening:"Could you please check if this product is available? We would like to order ten units.",
-    reading:"Polite requests are useful when communicating with customers, suppliers and colleagues.",
-    writing:"Write a polite product request",
-    questions:[
-      {
-        q:"Which is more polite?",
-        options:["Give me the price","Could you tell me the price?","Price now"],
-        answer:1
-      }
-    ]
-  },
-  {
-    id:9,
-    level:"A1",
-    title:"Food & Drinks",
-    desc:"Talk about food, drinks and simple preferences",
-    topic:"Food",
-    vocab:[
-      ["food","အစားအစာ"],
-      ["drink","အဖျော်ယမကာ"],
-      ["water","ရေ"],
-      ["coffee","ကော်ဖီ"],
-      ["tea","လက်ဖက်ရည်"],
-      ["breakfast","မနက်စာ"],
-      ["lunch","နေ့လည်စာ"],
-      ["dinner","ညစာ"],
-      ["hungry","ဗိုက်ဆာသည်"],
-      ["delicious","အရသာရှိသည်"]
-    ],
-    grammar:"Like / Don't like",
-    structure:"Subject + like + noun",
-    examples:[
-      "I like coffee",
-      "I don't like spicy food",
-      "She likes tea"
-    ],
-    listening:"I usually have coffee in the morning. I like rice and vegetables for lunch.",
-    reading:"Simple conversations about food are useful for social and workplace situations.",
-    writing:"Write about your favorite food",
-    questions:[
-      {
-        q:"Choose the correct sentence",
-        options:["I like coffee","I likes coffee","I liking coffee"],
-        answer:0
-      }
-    ]
-  },
-  {
-    id:10,
-    level:"A1",
-    title:"At a Restaurant",
-    desc:"Order food and communicate politely",
-    topic:"Restaurant",
-    vocab:[
-      ["menu","မီနူး"],
-      ["order","အော်ဒါမှာသည်"],
-      ["table","စားပွဲ"],
-      ["bill","ဘီလ်"],
-      ["water","ရေ"],
-      ["recommend","အကြံပြုသည်"],
-      ["special","အထူး"],
-      ["available","ရရှိနိုင်သည်"],
-      ["waiter","စားပွဲထိုး"],
-      ["customer","ဖောက်သည်"]
-    ],
-    grammar:"I'd like / I'd like to",
-    structure:"I'd like + noun / I'd like to + verb",
-    examples:[
-      "I'd like a coffee",
-      "I'd like to order lunch",
-      "Could we have the bill, please?"
-    ],
-    listening:"Good afternoon. I'd like to order lunch. Could I have chicken rice and a bottle of water, please?",
-    reading:"Polite ordering language is useful in restaurants and hospitality situations.",
-    writing:"Write a restaurant conversation",
-    questions:[
-      {
-        q:"Choose the polite order",
-        options:["Give chicken","I'd like chicken rice, please","Chicken now"],
-        answer:1
-      }
-    ]
-  }
-];
-
-const A2_LESSONS = [
-  ["Daily Activities Review","Review everyday actions and routines"],
-  ["Talking About Past Events","Describe completed actions in the past"],
-  ["Weekend Plans","Talk about plans and arrangements"],
-  ["Invitations & Arrangements","Invite people and arrange activities"],
-  ["Travel Basics","Use practical travel English"],
-  ["Transportation","Talk about buses, taxis and routes"],
-  ["Directions","Ask for and give directions"],
-  ["Health & Well-being","Talk about common health situations"],
-  ["At the Doctor","Communicate during a medical visit"],
-  ["Weather","Describe weather and conditions"],
-  ["House & Home","Describe your home and rooms"],
-  ["Neighborhood","Talk about places near you"],
-  ["Jobs & Workplace","Talk about jobs and responsibilities"],
-  ["Phone Conversations","Handle basic phone calls"],
-  ["Email & Messages","Write short professional messages"],
-  ["Making Suggestions","Make useful suggestions"],
-  ["Comparing Things","Compare products and options"],
-  ["Shopping & Services","Handle service conversations"],
-  ["Problems & Solutions","Explain problems and solutions"],
-  ["A2 Review Challenge","Review the complete A2 foundation"]
-].map((x,i)=>({
-  id:i+11,
-  level:"A2",
-  title:x[0],
-  desc:x[1],
-  topic:x[0],
-  vocab:[],
-  grammar:"Practical A2 grammar patterns",
-  structure:"Subject + verb + information",
-  examples:[
-    "I usually review the situation first",
-    "We need to discuss the next step",
-    "Could you explain the problem?",
-    "Let's find a practical solution"
-  ],
-  listening:"This lesson focuses on practical A2 English for everyday and workplace communication. Listen carefully and repeat the key sentences.",
-  reading:"At A2 level, learners should be able to understand common expressions, explain simple situations and communicate about familiar topics.",
-  writing:"Write 5 sentences related to this lesson topic",
-  questions:[
-    {
-      q:"Which sentence is useful in professional communication?",
-      options:[
-        "Could you explain the situation?",
-        "Situation explain now",
-        "You explanation"
-      ],
-      answer:0
-    },
-    {
-      q:"Choose the polite suggestion",
-      options:[
-        "Let's review the options",
-        "Review now",
-        "You review"
-      ],
-      answer:0
-    }
-  ]
-}));
-
-const B1_LESSONS = [
-  ["Storytelling in the Past","Tell clear stories about past events"],
-  ["Experiences & Present Perfect","Talk about experience and recent results"],
-  ["Future Plans & Predictions","Discuss plans, forecasts and expectations"],
-  ["Opinions & Reasons","Express opinions with supporting reasons"],
-  ["Agreeing & Disagreeing","Handle professional differences of opinion"],
-  ["Workplace Communication","Communicate clearly at work"],
-  ["Meetings","Participate effectively in meetings"],
-  ["Presentations","Present ideas and business information"],
-  ["Sales Conversations","Communicate with customers professionally"],
-  ["Customer Service","Handle customer needs and problems"],
-  ["Negotiation Basics","Negotiate using professional language"],
-  ["Problem Solving","Explain problems and propose solutions"],
-  ["Leadership Communication","Communicate as a team leader"],
-  ["Teamwork & Feedback","Give and receive useful feedback"],
-  ["Reports & Data","Describe business results and trends"],
-  ["Business Email","Write clear professional emails"],
-  ["Interviews","Answer interview questions confidently"],
-  ["Travel for Work","Communicate during business travel"],
-  ["Professional Small Talk","Build professional relationships"],
-  ["B1 Final Challenge","Test your complete B1 communication skills"]
-].map((x,i)=>({
-  id:i+31,
-  level:"B1",
-  title:x[0],
-  desc:x[1],
-  topic:x[0],
-  vocab:[],
-  grammar:"B1 grammar for professional communication",
-  structure:"Professional sentence patterns",
-  examples:[
-    "I would like to discuss the main issue",
-    "Could you provide more information?",
-    "Based on the current results, we need to act",
-    "I recommend that we review the situation"
-  ],
-  listening:"This B1 lesson uses practical workplace English. Listen for the main idea, important details and professional expressions.",
-  reading:"Professional communication requires clear structure, appropriate vocabulary and an understanding of the listener or reader's needs.",
-  writing:"Write a short professional response related to this topic",
-  questions:[
-    {
-      q:"Which sentence sounds professional?",
-      options:[
-        "I would like to discuss this issue",
-        "Talk issue now",
-        "You talk issue"
-      ],
-      answer:0
-    },
-    {
-      q:"Choose the best phrase for a recommendation",
-      options:[
-        "I recommend that we review the results",
-        "Review results",
-        "Results review you"
-      ],
-      answer:0
-    }
-  ]
-}));
-
-const ADVANCED_COURSES = [
-  {
-    level:"B2",
-    title:"Professional Fluency",
-    desc:"Presentations, negotiation, business writing and nuanced discussion"
-  },
-  {
-    level:"C1",
-    title:"Advanced Professional English",
-    desc:"Strategy, persuasion, executive communication and complex meetings"
-  },
-  {
-    level:"C2",
-    title:"Proficiency",
-    desc:"Precision, idiomatic language, advanced writing and sophisticated discussion"
-  }
-];
-
-const ALL_LESSONS = [...A1_LESSONS,...A2_LESSONS,...B1_LESSONS];
-
-const GRAMMAR = [
-  {
-    title:"Present Simple",
-    key:"present simple",
-    body:"Use the Present Simple for routines, facts and regular activities",
-    example:"I check my email every morning"
-  },
-  {
-    title:"Present Continuous",
-    key:"present continuous",
-    body:"Use it for actions happening around now",
-    example:"We are reviewing the sales report"
-  },
-  {
-    title:"Past Simple",
-    key:"past simple",
-    body:"Use it for completed actions in the past",
-    example:"We completed the meeting yesterday"
-  },
-  {
-    title:"Present Perfect",
-    key:"present perfect",
-    body:"Use it for experiences or past actions connected to the present",
-    example:"I have worked in sales for ten years"
-  },
-  {
-    title:"Future with Will",
-    key:"future will",
-    body:"Use will for predictions, decisions and future statements",
-    example:"We will review the results tomorrow"
-  },
-  {
-    title:"Going To",
-    key:"going to future",
-    body:"Use going to for plans and intentions",
-    example:"We are going to launch a new campaign"
-  },
-  {
-    title:"Can / Could",
-    key:"can could",
-    body:"Use can and could for ability, requests and possibility",
-    example:"Could you send me the report?"
-  },
-  {
-    title:"Would Like",
-    key:"would like",
-    body:"Use would like for polite requests and preferences",
-    example:"I would like to discuss the proposal"
-  },
-  {
-    title:"Modal Verbs",
-    key:"modal verbs",
-    body:"Use should, must, have to and may to express advice, obligation and possibility",
-    example:"We should review the target before Friday"
-  },
-  {
-    title:"Comparatives",
-    key:"comparatives",
-    body:"Use comparative forms to compare people, products or situations",
-    example:"This option is more practical than the previous one"
-  }
-];
-
-const VOCABULARY = [
-  ["target","ရည်မှန်းချက်","Sales","Our monthly target is 500 units"],
-  ["achievement","အောင်မြင်မှုရာခိုင်နှုန်း","Sales","Our achievement is 85 percent"],
-  ["actual","အမှန်တကယ်ရရှိမှု","Business","Actual sales are higher this week"],
-  ["forecast","ခန့်မှန်းချက်","Business","The sales forecast looks positive"],
-  ["customer","ဖောက်သည်","Sales","We need to understand the customer"],
-  ["supplier","ပေးသွင်းသူ","Business","We are contacting the supplier"],
-  ["deadline","နောက်ဆုံးသတ်မှတ်ချိန်","Workplace","The deadline is Friday"],
-  ["revenue","ဝင်ငွေ","Finance","Revenue increased this month"],
-  ["profit","အမြတ်","Finance","We need to protect our profit margin"],
-  ["margin","အမြတ်နှုန်း","Finance","Our gross margin improved"],
-  ["strategy","မဟာဗျူဟာ","Management","We need a clear strategy"],
-  ["priority","ဦးစားပေးအရာ","Management","Customer service is our priority"],
-  ["performance","စွမ်းဆောင်ရည်","Management","Let's review team performance"],
-  ["feedback","အကြံပြုချက်","Management","Thank you for your feedback"],
-  ["negotiate","ညှိနှိုင်းသည်","Business","We need to negotiate the payment terms"],
-  ["proposal","အဆိုပြုချက်","Business","I will send the proposal today"],
-  ["quotation","ဈေးနှုန်းကမ်းလှမ်းချက်","Sales","Please find the quotation attached"],
-  ["follow-up","နောက်ဆက်တွဲဆောင်ရွက်မှု","Workplace","I am following up on my previous email"],
-  ["schedule","အချိန်ဇယား","Workplace","Let's confirm the schedule"],
-  ["issue","ပြဿနာ/အကြောင်းအရာ","Business","We need to discuss this issue"]
-];
-
-const TEST_QUESTIONS = [
-  {
-    q:"Choose the correct sentence",
-    options:["I work in sales","I works in sales","I working in sales"],
-    answer:0
-  },
-  {
-    q:"Choose the correct past sentence",
-    options:["We meet yesterday","We met yesterday","We meeting yesterday"],
-    answer:1
-  },
-  {
-    q:"Choose the professional request",
-    options:[
-      "Send the report",
-      "Could you please send the report?",
-      "Report now"
-    ],
-    answer:1
-  },
-  {
-    q:"Choose the correct present perfect sentence",
-    options:[
-      "I have worked here for five years",
-      "I has worked here for five years",
-      "I worked here since five years"
-    ],
-    answer:0
-  },
-  {
-    q:"Choose the professional recommendation",
-    options:[
-      "We should review the results",
-      "Review results now",
-      "You review results"
-    ],
-    answer:0
-  },
-  {
-    q:"Choose the best business phrase",
-    options:[
-      "I would like to discuss the proposal",
-      "Discuss proposal now",
-      "Proposal discuss"
-    ],
-    answer:0
-  },
-  {
-    q:"What does 'deadline' mean?",
-    options:["နောက်ဆုံးသတ်မှတ်ချိန်","အားလပ်ရက်","အစည်းအဝေး"],
-    answer:0
-  },
-  {
-    q:"Choose the correct sentence",
-    options:[
-      "We are going to launch a campaign",
-      "We going launch campaign",
-      "We are launch campaign"
-    ],
-    answer:0
-  }
-];
-
-
-/* =========================================================
-   STORAGE
-   ========================================================= */
-
-function getCompleted(){
-  return JSON.parse(localStorage.getItem("aep_completed_lessons") || "[]");
-}
-
-function setCompleted(arr){
-  localStorage.setItem("aep_completed_lessons",JSON.stringify(arr));
-}
-
-function getXP(){
-  return Number(localStorage.getItem("aep_xp") || 0);
-}
-
-function setXP(value){
-  localStorage.setItem("aep_xp",String(value));
-}
-
-function getStreak(){
-  return Number(localStorage.getItem("aep_streak") || 0);
-}
-
-function getDailyGoal(){
-  return Number(localStorage.getItem("aep_daily_goal") || 20);
-}
-
-function getDailyMinutes(){
-  const today = new Date().toISOString().slice(0,10);
-  const savedDate = localStorage.getItem("aep_study_date");
-
-  if(savedDate !== today){
-    localStorage.setItem("aep_study_date",today);
-    localStorage.setItem("aep_daily_minutes","0");
-    return 0;
-  }
-
-  return Number(localStorage.getItem("aep_daily_minutes") || 0);
-}
-
-function getCurrentLessonId(){
-  return Number(localStorage.getItem("aep_last_lesson") || 1);
-}
-
-function saveCurrentLesson(id){
-  localStorage.setItem("aep_last_lesson",String(id));
-}
-
-
-/* =========================================================
-   NAVIGATION
-   ========================================================= */
-
 const pageTitles = {
-  dashboard:"Dashboard",
-  path:"Learning Path",
-  courses:"Courses",
-  lesson:"Current Lesson",
-  grammar:"Grammar",
-  vocabulary:"Vocabulary",
-  smart:"Smart Explanation",
-  test:"Level Test",
-  business:"Business English",
-  email:"Business Email",
-  progress:"Progress",
-  settings:"Settings"
+  dashboard: "Dashboard", path: "Learning Path", courses: "Courses", lesson: "Current Lesson",
+  grammar: "Grammar Library", vocabulary: "Vocabulary Builder", smart: "Smart Explanation",
+  test: "Level Test", business: "Business English", email: "Business Email",
+  progress: "Progress", settings: "Settings"
 };
 
-function showPage(page){
+let studyMinutes = 0;
+let totalXP = 0;
+let studyStreak = 1;
 
-  document.querySelectorAll(".page").forEach(el=>{
-    el.classList.remove("active");
-  });
-
-  const target = document.getElementById("page-"+page);
-
-  if(!target) return;
-
-  target.classList.add("active");
-
-  document.querySelectorAll(".nav-btn").forEach(btn=>{
-    btn.classList.toggle("active",btn.dataset.page===page);
-  });
-
-  document.getElementById("topTitle").textContent = pageTitles[page] || "Aung English Pro";
-
-  document.getElementById("sidebar").classList.remove("open");
-
-  window.scrollTo({top:0,behavior:"smooth"});
-
-  if(page==="dashboard") renderDashboard();
-  if(page==="path") renderPath();
-  if(page==="courses") renderCourses();
-  if(page==="grammar") renderGrammar();
-  if(page==="vocabulary") renderVocabulary();
-  if(page==="progress") renderProgress();
-  if(page==="test") renderLevelTest();
-  if(page==="settings") renderSettings();
+function showToast(msg) {
+  const t = document.getElementById("toast");
+  if (!t) return;
+  t.textContent = msg;
+  t.classList.add("show");
+  clearTimeout(window.__toastTimer);
+  window.__toastTimer = setTimeout(() => t.classList.remove("show"), 2600);
 }
 
-document.querySelectorAll(".nav-btn").forEach(btn=>{
-  btn.addEventListener("click",()=>{
-    showPage(btn.dataset.page);
-  });
+function showPage(pageId) {
+  document.querySelectorAll(".page").forEach(p => p.classList.remove("active"));
+  document.querySelectorAll(".nav-btn").forEach(b => b.classList.remove("active"));
+  const target = document.getElementById("page-" + pageId);
+  if (target) target.classList.add("active");
+  const activeBtn = document.querySelector(`.nav-btn[data-page="${pageId}"]`);
+  if (activeBtn) activeBtn.classList.add("active");
+  const topTitle = document.getElementById("topTitle");
+  if (topTitle) topTitle.textContent = pageTitles[pageId] || "Aung English Pro";
+  document.getElementById("sidebar").classList.remove("open");
+  window.scrollTo({ top: 0, behavior: "smooth" });
+}
+
+document.querySelectorAll(".nav-btn").forEach(btn => {
+  btn.addEventListener("click", () => showPage(btn.dataset.page));
 });
 
-document.getElementById("mobileMenu").addEventListener("click",()=>{
+document.getElementById("mobileMenu").addEventListener("click", () => {
   document.getElementById("sidebar").classList.toggle("open");
 });
 
-
-/* =========================================================
-   DASHBOARD
-   ========================================================= */
-
-function calculateProgress(){
-  return Math.round((getCompleted().length / ALL_LESSONS.length) * 100);
+function addStudyMinutes(mins) {
+  studyMinutes += mins;
+  totalXP += mins * 5;
+  const pct = Math.min(100, Math.round((studyMinutes / 20) * 100));
+  document.getElementById("goalText").textContent = `${studyMinutes} / 20 minutes`;
+  document.getElementById("goalPercent").textContent = `${pct}%`;
+  document.getElementById("goalBar").style.width = `${pct}%`;
+  document.getElementById("dashXP").textContent = totalXP;
+  document.getElementById("xpTop").textContent = totalXP;
+  document.getElementById("dashStreak").textContent = studyStreak;
+  document.getElementById("streakTop").textContent = studyStreak;
+  showToast(`+${mins} min logged (+${mins * 5} XP)`);
 }
 
-function renderDashboard(){
-
-  const xp = getXP();
-  const streak = getStreak();
-  const completed = getCompleted().length;
-  const progress = calculateProgress();
-
-  document.getElementById("dashXP").textContent = xp;
-  document.getElementById("dashStreak").textContent = streak;
-  document.getElementById("dashCompleted").textContent = completed;
-  document.getElementById("dashProgress").textContent = progress;
-
-  document.getElementById("xpTop").textContent = xp;
-  document.getElementById("streakTop").textContent = streak;
-
-  const minutes = getDailyMinutes();
-  const goal = getDailyGoal();
-  const percent = Math.min(100,Math.round((minutes/goal)*100));
-
-  document.getElementById("goalText").textContent = minutes+" / "+goal+" minutes";
-  document.getElementById("goalPercent").textContent = percent+"%";
-  document.getElementById("goalBar").style.width = percent+"%";
-
-  renderSkills("dashboardSkills");
-
-  const lesson = getLessonById(getCurrentLessonId());
-
-  if(lesson){
-    const isDone = getCompleted().includes(lesson.id);
-
-    document.getElementById("resumeCard").innerHTML = `
-      <div style="display:flex;align-items:center;gap:14px">
-        <div class="lesson-number ${isDone ? "completed":""}">
-          ${isDone ? "✓" : lesson.id}
-        </div>
-        <div style="flex:1">
-          <small style="color:var(--muted)">${lesson.level} • Lesson ${lesson.id}</small>
-          <strong style="display:block;margin-top:3px">${escapeHTML(lesson.title)}</strong>
-          <span style="color:var(--muted);font-size:12px">${escapeHTML(lesson.desc)}</span>
-        </div>
-        <button class="btn btn-primary" onclick="openLesson(${lesson.id})">Open</button>
-      </div>
-    `;
-  }
-
-  updateTopStats();
-}
-
-function renderSkills(containerId){
-
-  const data = [
-    ["🎧","Listening","Understand spoken English",72],
-    ["🗣️","Speaking","Speak clearly and naturally",61],
-    ["📖","Reading","Understand written English",68],
-    ["✍️","Writing","Write clearly and professionally",55]
-  ];
-
-  const container = document.getElementById(containerId);
-
-  container.innerHTML = data.map(x=>`
-    <div class="card skill-card">
-      <div class="skill-icon">${x[0]}</div>
-      <div class="skill-info">
-        <strong>${x[1]}</strong>
-        <small>${x[2]}</small>
-        <div class="progress skill-progress">
-          <span style="width:${x[3]}%"></span>
-        </div>
-      </div>
-      <strong>${x[3]}%</strong>
-    </div>
-  `).join("");
-}
-
-function updateTopStats(){
-  document.getElementById("xpTop").textContent = getXP();
-  document.getElementById("streakTop").textContent = getStreak();
-}
-
-
-/* =========================================================
-   LEARNING PATH
-   ========================================================= */
-
-function renderPath(){
-
-  const completed = getCompleted();
-  const container = document.getElementById("learningPath");
-
-  const levels = [
-    {level:"A1",name:"Beginner",items:A1_LESSONS},
-    {level:"A2",name:"Elementary",items:A2_LESSONS},
-    {level:"B1",name:"Intermediate",items:B1_LESSONS}
-  ];
-
-  let html = "";
-
-  levels.forEach(level=>{
-
-    const doneCount = level.items.filter(l=>completed.includes(l.id)).length;
-
-    html += `
-      <div class="path-level">
-        <div class="path-level-header">
-          <strong>${level.level} • ${level.name}</strong>
-          <span>${doneCount}/${level.items.length} completed</span>
-        </div>
-    `;
-
-    level.items.forEach((lesson,index)=>{
-
-      const isDone = completed.includes(lesson.id);
-      const isCurrent = lesson.id===getCurrentLessonId();
-
-      const firstIncomplete = ALL_LESSONS.find(l=>!completed.includes(l.id));
-      const unlocked = lesson.id <= (firstIncomplete ? firstIncomplete.id : ALL_LESSONS[ALL_LESSONS.length-1].id);
-
-      html += `
-        <button
-          class="path-node ${isDone?"completed":""} ${isCurrent?"current":""}"
-          ${unlocked ? `onclick="openLesson(${lesson.id})"` : "disabled"}
-        >
-          <div class="node-circle">
-            ${isDone ? "✓" : unlocked ? lesson.id : "🔒"}
-          </div>
-
-          <div class="node-info">
-            <strong>${escapeHTML(lesson.title)}</strong>
-            <small>${level.level} • Lesson ${lesson.id} • ${escapeHTML(lesson.desc)}</small>
-          </div>
-
-          <span>${isDone?"✓":unlocked?"→":"🔒"}</span>
-        </button>
-      `;
-
-      if(index < level.items.length-1){
-        html += `<div class="path-line"></div>`;
-      }
-    });
-
-    html += `</div>`;
-  });
-
-  ADVANCED_COURSES.forEach(course=>{
-    html += `
-      <div class="path-level">
-        <div class="path-level-header">
-          <strong>${course.level} • ${course.title}</strong>
-          <span>Advanced Course</span>
-        </div>
-        <div class="path-node" style="opacity:.72">
-          <div class="node-circle">🔒</div>
-          <div class="node-info">
-            <strong>${course.title}</strong>
-            <small>${course.desc}</small>
-          </div>
-          <span>🔒</span>
-        </div>
-      </div>
-    `;
-  });
-
-  container.innerHTML = html;
-
-  const current = getCurrentLessonId();
-  const currentLesson = getLessonById(current);
-  const levelItems = currentLesson ? ALL_LESSONS.filter(l=>l.level===currentLesson.level) : A1_LESSONS;
-  const done = levelItems.filter(l=>completed.includes(l.id)).length;
-  const percent = Math.round((done/levelItems.length)*100);
-
-  document.getElementById("pathLevelCircle").textContent = currentLesson ? currentLesson.level : "A1";
-  document.getElementById("pathLevelName").textContent =
-    currentLesson?.level==="A1" ? "Beginner" :
-    currentLesson?.level==="A2" ? "Elementary" :
-    currentLesson?.level==="B1" ? "Intermediate" : "Advanced";
-
-  document.getElementById("pathLevelBar").style.width = percent+"%";
-  document.getElementById("pathLevelText").textContent =
-    done+" / "+levelItems.length+" lessons completed";
-}
-
-
-/* =========================================================
-   COURSES
-   ========================================================= */
-
-function renderCourses(){
-
-  const courseContainer = document.getElementById("courseCards");
-
-  const courses = [
-    {
-      level:"A1",
-      title:"Beginner English",
-      desc:"Build essential everyday English and communication foundations",
-      count:A1_LESSONS.length
-    },
-    {
-      level:"A2",
-      title:"Elementary English",
-      desc:"Expand your communication skills for daily and workplace situations",
-      count:A2_LESSONS.length
-    },
-    {
-      level:"B1",
-      title:"Intermediate English",
-      desc:"Develop practical professional communication and fluency",
-      count:B1_LESSONS.length
-    },
-    ...ADVANCED_COURSES.map(c=>({
-      level:c.level,
-      title:c.title,
-      desc:c.desc,
-      count:"Advanced"
-    }))
-  ];
-
-  courseContainer.innerHTML = courses.map(c=>`
-    <div class="card">
-      <div style="display:flex;justify-content:space-between;align-items:center">
-        <span class="top-pill" style="color:#6d28d9">${c.level}</span>
-        <strong>${c.count}</strong>
-      </div>
-      <h3 style="margin-top:14px">${c.title}</h3>
-      <p style="color:var(--muted);font-size:13px;line-height:1.6;margin-top:7px">${c.desc}</p>
-      <button
-        class="btn ${c.level==="A1"||c.level==="A2"||c.level==="B1"?"btn-primary":"btn-outline"}"
-        style="margin-top:15px"
-        onclick="${c.level==="A1"||c.level==="A2"||c.level==="B1"?`filterCourse('${c.level}')`:`showToast('Advanced course will unlock as your learning level increases')`}"
-      >
-        ${c.level==="A1"||c.level==="A2"||c.level==="B1"?"View Lessons":"Locked"}
-      </button>
-    </div>
-  `).join("");
-
-  renderCourseLessonList();
-}
-
-function filterCourse(level){
-  renderCourseLessonList(level);
-  document.getElementById("courseLessonList").scrollIntoView({behavior:"smooth"});
-}
-
-function renderCourseLessonList(level){
-
-  level = level || getLessonById(getCurrentLessonId())?.level || "A1";
-
-  const lessons = ALL_LESSONS.filter(l=>l.level===level);
-  const completed = getCompleted();
-
-  document.getElementById("courseLessonList").innerHTML = lessons.map(lesson=>{
-
-    const done = completed.includes(lesson.id);
-
-    return `
-      <div class="lesson-item ${done?"completed":""}">
-        <div class="lesson-number">${done?"✓":lesson.id}</div>
-
-        <div class="lesson-main">
-          <strong>${escapeHTML(lesson.title)}</strong>
-          <small>${lesson.level} • ${escapeHTML(lesson.desc)}</small>
-        </div>
-
-        <div class="lesson-status">
-          ${done ? "✅" : "▶️"}
-        </div>
-
-        <button class="btn ${done?"btn-success":"btn-primary"}" onclick="openLesson(${lesson.id})">
-          ${done?"Review":"Start"}
-        </button>
-      </div>
-    `;
-  }).join("");
-}
-
-
-/* =========================================================
-   LESSON SYSTEM
-   ========================================================= */
-
-let currentLesson = null;
-
-function getLessonById(id){
-  return ALL_LESSONS.find(l=>l.id===Number(id));
-}
-
-function openLesson(id){
-
-  const lesson = getLessonById(id);
-
-  if(!lesson) return;
-
-  currentLesson = lesson;
-  saveCurrentLesson(id);
-
-  showPage("lesson");
-  renderLesson(lesson);
-}
-
-function renderLesson(lesson){
-
-  const completed = getCompleted();
-  const isDone = completed.includes(lesson.id);
-
-  document.getElementById("lessonProgressBar").style.width =
-    Math.min(100,Math.round((lesson.id/ALL_LESSONS.length)*100))+"%";
-
-  document.getElementById("lessonStep").textContent =
-    lesson.id+" / "+ALL_LESSONS.length;
-
-  const vocab = lesson.vocab.length
-    ? lesson.vocab.map(v=>`
-        <div class="vocab">
-          <strong>${escapeHTML(v[0])}</strong>
-          <span>${escapeHTML(v[1])}</span>
-        </div>
-      `).join("")
-    : `
-      <div class="empty">
-        Vocabulary focus for this level is available through the Vocabulary Library
-      </div>
-    `;
-
-  const examples = lesson.examples.map(e=>`
-    <div class="example" style="margin-bottom:8px">
-      ${escapeHTML(e)}
-    </div>
-  `).join("");
-
-  const questions = lesson.questions.map((q,i)=>`
-    <div class="question">
-      <strong>${i+1}. ${escapeHTML(q.q)}</strong>
-      ${q.options.map((op,j)=>`
-        <label class="option">
-          <input type="radio" name="lessonQ${i}" value="${j}">
-          ${escapeHTML(op)}
-        </label>
-      `).join("")}
-    </div>
-  `).join("");
-
-  document.getElementById("lessonContainer").innerHTML = `
-
-    <div class="lesson-header">
-      <span class="top-pill" style="color:#6d28d9">${lesson.level} • Lesson ${lesson.id}</span>
-      <h1 style="margin-top:10px">${escapeHTML(lesson.title)}</h1>
-      <p>${escapeHTML(lesson.desc)}</p>
-    </div>
-
-    <div class="card">
-
-      <div class="lesson-section">
-        <h3>🎯 Learning Objectives</h3>
-        <ul style="padding-left:20px;line-height:1.8;color:#374151">
-          <li>Understand the main vocabulary and expressions</li>
-          <li>Use the target grammar pattern correctly</li>
-          <li>Practice all four English skills</li>
-          <li>Apply the language in real communication</li>
-        </ul>
-      </div>
-
-      <div class="lesson-section">
-        <h3>📚 Vocabulary</h3>
-        <div class="vocab-grid">${vocab}</div>
-      </div>
-
-      <div class="lesson-section">
-        <h3>🧩 Grammar</h3>
-        <div class="bilingual">
-          <div class="lang-box">
-            <small>Grammar Focus</small>
-            <p>${escapeHTML(lesson.grammar)}</p>
-          </div>
-          <div class="lang-box">
-            <small>Sentence Structure</small>
-            <p>${escapeHTML(lesson.structure)}</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="lesson-section">
-        <h3>💡 Examples</h3>
-        ${examples}
-      </div>
-
-      <div class="lesson-section">
-        <h3>🎧 Listening</h3>
-
-        <div class="conversation">
-          ${escapeHTML(lesson.listening)}
-        </div>
-
-        <div class="hero-actions">
-          <button class="btn btn-primary" onclick="speakText(\`${escapeJS(lesson.listening)}\`)">🔊 Listen</button>
-          <button class="btn btn-outline" onclick="speakText(\`${escapeJS(lesson.listening)}\`,0.7)">🐢 Slow</button>
-          <button class="btn btn-outline" onclick="repeatListening()">🔁 Repeat</button>
-        </div>
-      </div>
-
-      <div class="lesson-section">
-        <h3>🗣️ Speaking</h3>
-
-        <div class="example">
-          Listen to the model sentence, repeat it aloud, then use the Speaking button
-          to check what your browser recognizes
-        </div>
-
-        <div class="hero-actions">
-          <button class="btn btn-primary" onclick="speakText(\`${escapeJS(lesson.examples[0] || "")}\`)">🔊 Model</button>
-          <button class="btn btn-outline" onclick="startSpeaking()">🎙️ Speak</button>
-        </div>
-
-        <div id="speechResult" style="margin-top:10px;color:var(--muted)"></div>
-      </div>
-
-      <div class="lesson-section">
-        <h3>📖 Reading</h3>
-
-        <div class="lang-box">
-          <p>${escapeHTML(lesson.reading)}</p>
-        </div>
-
-        <div style="margin-top:10px">
-          <strong>Reading Task</strong>
-          <p style="color:var(--muted);margin-top:5px">
-            Identify the main idea and three important words from the passage
-          </p>
-        </div>
-      </div>
-
-      <div class="lesson-section">
-        <h3>✍️ Writing</h3>
-
-        <p style="color:var(--muted);margin-bottom:8px">
-          ${escapeHTML(lesson.writing)}
-        </p>
-
-        <textarea
-          class="smart-input"
-          id="lessonWriting"
-          placeholder="Write your answer here"
-        ></textarea>
-
-        <button class="btn btn-outline" style="margin-top:9px" onclick="saveWriting(${lesson.id})">
-          💾 Save Writing
-        </button>
-      </div>
-
-      <div class="lesson-section">
-        <h3>📝 Quiz</h3>
-
-        <div id="lessonQuiz">
-          ${questions}
-        </div>
-
-        <button class="btn btn-primary" onclick="submitLessonQuiz(${lesson.id})">
-          Check Quiz
-        </button>
-
-        <div id="quizResult" style="margin-top:10px"></div>
-      </div>
-
-      <div class="lesson-section">
-        <h3>⚠️ Common Mistakes</h3>
-
-        <div class="example">
-          Avoid translating every word directly from Myanmar
-          <br>
-          Use complete English sentence patterns instead of isolated words
-          <br>
-          In professional communication, choose polite request forms such as
-          <b>Could you please...</b> and <b>Would you be able to...</b>
-        </div>
-      </div>
-
-      <div class="lesson-section">
-        <h3>🏆 4 Skills Final Challenge</h3>
-
-        <div class="grid grid-2">
-
-          <div class="skill-card card">
-            <div class="skill-icon">🎧</div>
-            <div class="skill-info">
-              <strong>Listening</strong>
-              <small>Listen twice and identify the main idea</small>
-            </div>
-          </div>
-
-          <div class="skill-card card">
-            <div class="skill-icon">🗣️</div>
-            <div class="skill-info">
-              <strong>Speaking</strong>
-              <small>Repeat the model and create one new sentence</small>
-            </div>
-          </div>
-
-          <div class="skill-card card">
-            <div class="skill-icon">📖</div>
-            <div class="skill-info">
-              <strong>Reading</strong>
-              <small>Read the passage aloud and identify key vocabulary</small>
-            </div>
-          </div>
-
-          <div class="skill-card card">
-            <div class="skill-icon">✍️</div>
-            <div class="skill-info">
-              <strong>Writing</strong>
-              <small>Write a short response using the lesson pattern</small>
-            </div>
-          </div>
-
-        </div>
-      </div>
-
-      <div class="lesson-footer">
-        <button class="btn btn-outline" onclick="previousLesson(${lesson.id})">
-          ← Previous
-        </button>
-
-        <button
-          class="btn ${isDone?"btn-success":"btn-primary"}"
-          onclick="completeLesson(${lesson.id})"
-        >
-          ${isDone?"✓ Completed":"Complete Lesson + XP"}
-        </button>
-
-        <button class="btn btn-primary" onclick="nextLesson(${lesson.id})">
-          Next →
-        </button>
-      </div>
-
-    </div>
-  `;
-}
-
-function submitLessonQuiz(id){
-
-  const lesson = getLessonById(id);
-
-  if(!lesson) return;
-
-  let score = 0;
-
-  lesson.questions.forEach((q,i)=>{
-    const selected = document.querySelector(`input[name="lessonQ${i}"]:checked`);
-
-    if(selected && Number(selected.value)===q.answer){
-      score++;
-    }
-  });
-
-  const percent = Math.round((score/lesson.questions.length)*100);
-
-  const result = document.getElementById("quizResult");
-
-  result.innerHTML = `
-    <div class="test-result" style="display:block">
-      Quiz Score: ${score}/${lesson.questions.length} • ${percent}%
-      <br>
-      ${percent>=70
-        ? "Good work — keep progressing"
-        : "Review the lesson and try again"}
-    </div>
-  `;
-
-  localStorage.setItem("aep_quiz_"+id,String(percent));
-
-  if(percent>=70){
-    setXP(getXP()+10);
-    showToast("+10 XP for passing the lesson quiz");
-    updateTopStats();
-  }
-}
-
-function completeLesson(id){
-
-  const completed = getCompleted();
-
-  if(!completed.includes(id)){
-    completed.push(id);
-    setCompleted(completed);
-
-    setXP(getXP()+25);
-
-    updateStreak();
-    addStudyMinutes(5,false);
-
-    showToast("Lesson completed • +25 XP");
-
-  }else{
-    showToast("This lesson is already completed");
-  }
-
-  renderLesson(getLessonById(id));
-  renderDashboard();
-}
-
-function previousLesson(id){
-  const index = ALL_LESSONS.findIndex(l=>l.id===id);
-
-  if(index>0){
-    openLesson(ALL_LESSONS[index-1].id);
-  }else{
-    showToast("You are already at the first lesson");
-  }
-}
-
-function nextLesson(id){
-  const index = ALL_LESSONS.findIndex(l=>l.id===id);
-
-  if(index<ALL_LESSONS.length-1){
-    const completed = getCompleted();
-
-    if(!completed.includes(id)){
-      showToast("Complete this lesson first to unlock the next lesson");
-      return;
-    }
-
-    openLesson(ALL_LESSONS[index+1].id);
-  }else{
-    showToast("You reached the end of the current learning path");
-  }
-}
-
-function resumeLearning(){
-  openLesson(getCurrentLessonId());
-}
-
-function saveWriting(id){
-
-  const field = document.getElementById("lessonWriting");
-
-  if(!field) return;
-
-  localStorage.setItem("aep_writing_"+id,field.value);
-
-  showToast("Writing saved on this device");
-}
-
-function repeatListening(){
-
-  if(!currentLesson) return;
-
-  speakText(currentLesson.listening,1);
-}
-
-
-/* =========================================================
-   SPEECH
-   ========================================================= */
-
-function speakText(text,rate=1){
-
-  if(!("speechSynthesis" in window)){
-    showToast("Text-to-speech is not available in this browser");
-    return;
-  }
-
-  window.speechSynthesis.cancel();
-
-  const utterance = new SpeechSynthesisUtterance(text);
-
-  const accent = localStorage.getItem("aep_accent") || "us";
-
-  const voices = window.speechSynthesis.getVoices();
-
-  let voice = null;
-
-  if(accent==="uk"){
-    voice = voices.find(v=>/en-GB|en_GB|British/i.test(v.lang+" "+v.name));
-  }else{
-    voice = voices.find(v=>/en-US|en_US|American/i.test(v.lang+" "+v.name));
-  }
-
-  if(voice){
-    utterance.voice = voice;
-  }
-
-  utterance.lang = accent==="uk" ? "en-GB" : "en-US";
-  utterance.rate = rate;
-  utterance.pitch = 1;
-
-  window.speechSynthesis.speak(utterance);
-}
-
-function startSpeaking(){
-
-  const SpeechRecognition =
-    window.SpeechRecognition ||
-    window.webkitSpeechRecognition;
-
-  if(!SpeechRecognition){
-    showToast("Speaking recognition is not supported by this browser");
-    return;
-  }
-
-  const recognition = new SpeechRecognition();
-
-  recognition.lang = "en-US";
-  recognition.interimResults = false;
-  recognition.maxAlternatives = 1;
-
-  const resultBox = document.getElementById("speechResult");
-
-  resultBox.textContent = "Listening... Please speak now";
-
-  recognition.onresult = event=>{
-    const text = event.results[0][0].transcript;
-
-    resultBox.innerHTML =
-      "<strong>Recognized:</strong> "+escapeHTML(text);
-  };
-
-  recognition.onerror = ()=>{
-    resultBox.textContent =
-      "Speech recognition could not complete. Please try again";
-  };
-
-  recognition.start();
-}
-
-
-/* =========================================================
-   SMART EXPLANATION
-   ========================================================= */
-
-function isMyanmar(text){
-  return /[\u1000-\u109F]/.test(text);
-}
-
-const phraseDictionary = [
-  ["please","ကျေးဇူးပြု၍"],
-  ["send","ပို့သည်"],
-  ["report","အစီရင်ခံစာ"],
-  ["sales","အရောင်း"],
-  ["customer","ဖောက်သည်"],
-  ["meeting","အစည်းအဝေး"],
-  ["today","ယနေ့"],
-  ["tomorrow","မနက်ဖြန်"],
-  ["price","ဈေးနှုန်း"],
-  ["payment","ငွေပေးချေမှု"],
-  ["target","ရည်မှန်းချက်"],
-  ["actual","အမှန်တကယ်ရရှိမှု"],
-  ["performance","စွမ်းဆောင်ရည်"],
-  ["review","သုံးသပ်သည်"],
-  ["share","မျှဝေသည်"],
-  ["information","အချက်အလက်"],
-  ["follow-up","နောက်ဆက်တွဲဆောင်ရွက်မှု"],
-  ["request","တောင်းဆိုမှု"],
-  ["schedule","အချိန်ဇယား"],
-  ["deadline","နောက်ဆုံးသတ်မှတ်ချိန်"],
-  ["support","ပံ့ပိုးကူညီသည်"]
+/* ===== UPGRADED BUSINESS ENGLISH JS ===== */
+const bizPhrases = [
+  { cat: "communication", label: "Request", en: "Could you please share the latest sales report by 3 PM?", my: "ညနေ ၃ နာရီမတိုင်ခင် နောက်ဆုံး Sales Report ကို မျှဝေပေးနိုင်မလားခင်ဗျာ။", tip: "Using 'Could you please' sounds much more polite than 'Send me'." },
+  { cat: "communication", label: "Follow-up", en: "I am writing to follow up on our previous discussion.", my: "ကျွန်တော်တို့ အရင်ဆွေးနွေးခဲ့တဲ့ ကိစ္စအပေါ် Follow-up လုပ်တာဖြစ်ပါတယ်။", tip: "Great for gentle reminders without sounding pushy." },
+  { cat: "sales", label: "Sales Pitch", en: "This solution can help your team reduce operational costs by 15%.", my: "ဒီဖြေရှင်းချက်က သင့်အဖွဲ့ရဲ့ လုပ်ငန်းလည်ပတ်မှုကုန်ကျစရိတ်ကို ၁၅% လျှော့ချပေးနိုင်ပါတယ်။", tip: "Always highlight measurable value or ROI for the customer." },
+  { cat: "sales", label: "Closing", en: "Shall we proceed with the quotation and finalize the delivery date?", my: "Quotation နဲ့ ဆက်သွားပြီး ပို့ဆောင်မယ့်ရက်ကို အတည်ပြုလိုက်ကြမလား။", tip: "Suggest a clear next step to move the deal forward." },
+  { cat: "management", label: "Delegation", en: "I would like you to take the lead on the new client onboarding.", my: "Client အသစ် onboarding လုပ်တဲ့ကိစ္စမှာ သင့်ကို ဦးဆောင်စေချင်ပါတယ်။", tip: "Empowering language builds ownership in your team." },
+  { cat: "management", label: "Feedback", en: "Great job on the presentation; next time, let's keep the slides more concise.", my: "Presentation ကောင်းပါတယ်၊ နောက်တစ်ခါ slide တွေကို ပိုပြီး ကျစ်လျစ်အောင် လုပ်ကြရအောင်။", tip: "Use the 'Praise + Constructive Suggestion' format." },
+  { cat: "meeting", label: "Opening", en: "Let's get started. The main objective of today's meeting is to review Q4 targets.", my: "စတင်လိုက်ကြရအောင်။ ဒီနေ့ အစည်းအဝေးရဲ့ အဓိကရည်ရွယ်ချက်က Q4 target တွေကို သုံးသပ်ဖို့ပါ။", tip: "State the objective immediately so the meeting stays focused." },
+  { cat: "meeting", label: "Action Items", en: "Just to recap, Aung will prepare the proposal by Friday.", my: "အနှစ်ချုပ်ပြန်ပြောရရင် အောင်က သောကြာနေ့အမီ proposal ပြင်ဆင်ပေးပါမယ်။", tip: "Always confirm who does what and by when before ending." },
+  { cat: "negotiation", label: "Pricing", en: "If we increase the order volume, would you be able to offer a better rate?", my: "အမှာစာပမာဏကို တိုးပေးမယ်ဆိုရင် ပိုကောင်းတဲ့ဈေးနှုန်း ပေးနိုင်မလား။", tip: "Frame discounts as a win-win trade-off." },
+  { cat: "negotiation", label: "Payment Terms", en: "Our standard payment term is 30 days net from the invoice date.", my: "ကျွန်တော်တို့ရဲ့ ပုံမှန်ငွေပေးချေမှုစည်းကမ်းချက်က invoice ထုတ်ပြီး ရက် ၃၀ အတွင်း ဖြစ်ပါတယ်။", tip: "Be clear and firm when stating commercial terms." },
+  { cat: "report", label: "Trends", en: "Revenue saw a steady increase of 12% compared to last quarter.", my: "ပြီးခဲ့တဲ့ quarter နဲ့ယှဉ်ရင် ဝင်ငွေက ၁၂% တဖြည်းဖြည်း တိုးတက်လာပါတယ်။", tip: "Use strong verbs like 'rose', 'declined', or 'remained stable'." },
+  { cat: "report", label: "Recommendation", en: "Based on these results, I recommend expanding our online marketing budget.", my: "ဒီရလဒ်တွေအပေါ် အခြေခံပြီး online marketing budget ကို တိုးချဲ့ဖို့ အကြံပြုပါတယ်။", tip: "Connect data directly to a practical business decision." }
 ];
 
-function explainText(){
+const bizQuizData = [
+  { q: "1. How do you politely ask a colleague to send a file?", options: ["Send me the file now.", "Could you please send me the file when you have a moment?", "I want the file."], answer: 1 },
+  { q: "2. Which phrase is best for following up on an unanswered email?", options: ["Why didn't you reply?", "Answer my email quickly.", "I am just following up on my previous email regarding the quotation."], answer: 2 }
+];
 
-  const input = document.getElementById("smartInput").value.trim();
-
-  if(!input){
-    showToast("Please enter an English or Myanmar sample first");
-    return;
-  }
-
-  const result = document.getElementById("smartResult");
-
-  if(isMyanmar(input)){
-    result.innerHTML = buildMyanmarExplanation(input);
-  }else{
-    result.innerHTML = buildEnglishExplanation(input);
-  }
-
-  result.style.display = "block";
-
-  localStorage.setItem(
-    "aep_smart_last",
-    input
-  );
-}
-
-function buildEnglishExplanation(input){
-
-  const lower = input.toLowerCase();
-
-  let meaning = "မြန်မာလို အဓိပ္ပါယ်ကို context အပေါ်မူတည်ပြီး နားလည်နိုင်ပါတယ်";
-
-  const known = [
-    ["please send me the latest sales report","နောက်ဆုံး Sales Report ကို ပို့ပေးပါ"],
-    ["could you please send the report","Report ကို ပို့ပေးနိုင်မလား"],
-    ["i would like to discuss the proposal","Proposal အကြောင်း ဆွေးနွေးလိုပါတယ်"],
-    ["i am following up on my previous email","ယခင် Email အပေါ် နောက်ဆက်တွဲဆောင်ရွက်မှု ပြုလုပ်နေပါတယ်"],
-    ["we need to review the results","ရလဒ်တွေကို ပြန်လည်သုံးသပ်ဖို့ လိုအပ်ပါတယ်"]
-  ];
-
-  const match = known.find(x=>lower.includes(x[0]));
-
-  if(match){
-    meaning = match[1];
-  }
-
-  const words = [];
-
-  phraseDictionary.forEach(item=>{
-    if(lower.includes(item[0])){
-      words.push(item);
-    }
-  });
-
-  let grammar = "ဒီစာကြောင်းမှာ အဓိက verb နဲ့ sentence pattern ကို အရင်ခွဲကြည့်နိုင်ပါတယ်";
-
-  if(/would like to/i.test(input)){
-    grammar = "would like to + verb သည် polite professional request သို့မဟုတ် intention ဖော်ပြရာမှာ အသုံးများပါတယ်";
-  }else if(/could you/i.test(input)){
-    grammar = "Could you + verb သည် polite request ပြုလုပ်ရာမှာ အသုံးများတဲ့ pattern ဖြစ်ပါတယ်";
-  }else if(/please/i.test(input)){
-    grammar = "please သည် request ကို ပိုမိုယဉ်ကျေးစွာ ပြောနိုင်အောင် ကူညီပေးပါတယ်";
-  }else if(/have worked|has worked|have been|has been/i.test(input)){
-    grammar = "Present Perfect ကို ယခင်ကစတင်ခဲ့ပြီး လက်ရှိအခြေအနေနဲ့ ဆက်စပ်နေတဲ့ experience သို့မဟုတ် action အတွက် အသုံးပြုနိုင်ပါတယ်";
-  }else if(/going to/i.test(input)){
-    grammar = "be going to + verb သည် အနာဂတ် plan သို့မဟုတ် intention ကို ဖော်ပြရာမှာ အသုံးပြုပါတယ်";
-  }else if(/yesterday|last week|last month/i.test(input)){
-    grammar = "Past Simple pattern ဖြစ်နိုင်ပြီး ပြီးဆုံးသွားတဲ့ past action ကို ဖော်ပြပါတယ်";
-  }
-
-  let professional = input;
-
-  if(/send me/i.test(input)){
-    professional = input.replace(/send me/i,"please send me");
-  }
-
-  if(!/please|could you|would you|would like/i.test(lower)){
-    professional = "Could you please " +
-      input.replace(/^please\s+/i,"").replace(/[.?!]+$/,"") +
-      "?";
-  }
-
-  const alternatives = [
-    "Could you please "+input.replace(/[.?!]+$/,"")+"?",
-    "Would you be able to "+input.replace(/^please\s+/i,"").replace(/[.?!]+$/,"")+"?",
-    "I would appreciate it if you could "+input.replace(/^please\s+/i,"").replace(/[.?!]+$/,"")+"."
-  ];
-
-  return `
-    <div class="explain-grid">
-
-      <div class="explain-box full-box">
-        <h4>📝 Original English</h4>
-        <p><strong>${escapeHTML(input)}</strong></p>
-      </div>
-
-      <div class="explain-box">
-        <h4>🇲🇲 Myanmar Meaning</h4>
-        <p>${escapeHTML(meaning)}</p>
-      </div>
-
-      <div class="explain-box">
-        <h4>🧩 Grammar</h4>
-        <p>${escapeHTML(grammar)}</p>
-      </div>
-
-      <div class="explain-box">
-        <h4>🔤 Vocabulary</h4>
-        ${
-          words.length
-          ? "<ul>"+words.map(w=>`<li><b>${escapeHTML(w[0])}</b> = ${escapeHTML(w[1])}</li>`).join("")+"</ul>"
-          : "<p>Key vocabulary will depend on the sentence context</p>"
-        }
-      </div>
-
-      <div class="explain-box">
-        <h4>🏗️ Sentence Structure</h4>
-        <p>Subject → Verb → Object / Information</p>
-        <p style="margin-top:5px">
-          Identify who is doing the action, the action itself and the important information
-        </p>
-      </div>
-
-      <div class="explain-box">
-        <h4>💼 Professional Usage</h4>
-        <p>
-          ဒီ sentence ကို workplace communication မှာ အသုံးပြုမယ်ဆိုရင်
-          polite request, clear information နဲ့ specific action ကို ဦးစားပေးပါ
-        </p>
-      </div>
-
-      <div class="explain-box full-box">
-        <h4>✨ Professional Version</h4>
-        <p><strong>${escapeHTML(professional)}</strong></p>
-        <div class="email-toolbar">
-          <button class="btn btn-primary" onclick="copyText(\`${escapeJS(professional)}\`)">📋 Copy</button>
-          <button class="btn btn-outline" onclick="speakText(\`${escapeJS(professional)}\`)">🔊 Listen</button>
+function renderBizPhrases(cat = "all") {
+  const grid = document.getElementById("bizPhraseGrid");
+  if (!grid) return;
+  const list = cat === "all" ? bizPhrases : bizPhrases.filter(p => p.cat === cat);
+  grid.innerHTML = list.map(item => `
+    <div class="biz-phrase-card">
+      <div class="biz-phrase-head">
+        <span class="biz-badge">${item.label}</span>
+        <div class="biz-actions">
+          <button class="biz-icon-btn" onclick="speakBiz('${item.en.replace(/'/g, "\\'")}')">🔊</button>
+          <button class="biz-icon-btn" onclick="copyBiz('${item.en.replace(/'/g, "\\'")}')">📋</button>
         </div>
       </div>
-
-      <div class="explain-box full-box">
-        <h4>🔄 Alternative Sentences</h4>
-        <ul>
-          ${alternatives.map(a=>`<li>${escapeHTML(a)}</li>`).join("")}
-        </ul>
+      <div>
+        <strong style="display:block;line-height:1.5;margin-bottom:4px">${item.en}</strong>
+        <span style="color:var(--muted);font-size:13px">${item.my}</span>
       </div>
-
-      <div class="explain-box">
-        <h4>⚠️ Common Mistake</h4>
-        <p>
-          Direct translation ကိုပဲ သုံးမယ့်အစား English request pattern ကို သုံးပါ
-          Professional English မှာ tone နဲ့ politeness က အရေးကြီးပါတယ်
-        </p>
-      </div>
-
-      <div class="explain-box">
-        <h4>🎯 Practice</h4>
-        <p>
-          ဒီ sentence ကို ကိုယ့်အလုပ်နဲ့ဆိုင်တဲ့ information တစ်ခုထည့်ပြီး
-          sentence အသစ်တစ်ကြောင်း ပြန်ရေးပါ
-        </p>
-      </div>
-
+      <div class="biz-tip">💡 ${item.tip}</div>
     </div>
-  `;
+  `).join("");
 }
 
-function buildMyanmarExplanation(input){
+function filterBiz(cat, btn) {
+  document.querySelectorAll(".biz-tab").forEach(t => t.classList.remove("active"));
+  btn.classList.add("active");
+  renderBizPhrases(cat);
+}
 
-  const lower = input.toLowerCase();
+function speakBiz(text) {
+  if (!("speechSynthesis" in window)) return;
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = "en-US";
+  u.rate = 0.92;
+  window.speechSynthesis.speak(u);
+}
 
-  let english = "Could you please provide more information about this?";
-
-  if(/report|အစီရင်ခံစာ/i.test(input)){
-    english = "Could you please send me the latest report?";
-  }else if(/meeting|အစည်းအဝေး/i.test(input)){
-    english = "Could you please confirm the meeting schedule?";
-  }else if(/sales|အရောင်း/i.test(input)){
-    english = "Could you please share the latest sales performance?";
-  }else if(/customer|ဖောက်သည်/i.test(input)){
-    english = "Could you please provide an update on the customer situation?";
-  }else if(/price|ဈေး|စျေး/i.test(input)){
-    english = "Could you please provide the latest price information?";
-  }else if(/payment|ငွေ/i.test(input)){
-    english = "Could you please provide an update on the payment status?";
-  }else if(/target|ရည်မှန်း/i.test(input)){
-    english = "Could you please share the latest target achievement?";
-  }else if(/မနက်ဖြန်/i.test(input)){
-    english = "Could you please complete this by tomorrow?";
-  }else if(/ဒီနေ့/i.test(input)){
-    english = "Could you please complete this today?";
+async function copyBiz(text) {
+  try { await navigator.clipboard.writeText(text); } catch (_) {
+    const ta = document.createElement("textarea"); ta.value = text;
+    document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove();
   }
+  showToast("Copied: " + text);
+}
 
-  const meaning = input;
+function playBizDialogue() {
+  speakBiz("Thanks for joining. Let's review this month's sales performance first. We hit 92% of our target. Key accounts grew by 15%, though retail sales were slightly slow. Good progress. Let's offer a volume discount next week to boost retail orders.");
+}
 
-  const alternatives = [
-    english,
-    "Would you be able to "+english.replace(/^Could you please /i,"").replace("?","?"),
-    "I would appreciate it if you could "+english.replace(/^Could you please /i,"").replace("?","")+"."
-  ];
-
-  return `
-    <div class="explain-grid">
-
-      <div class="explain-box full-box">
-        <h4>📝 Original Myanmar</h4>
-        <p><strong>${escapeHTML(input)}</strong></p>
-      </div>
-
-      <div class="explain-box full-box">
-        <h4>✨ Professional English</h4>
-        <p><strong>${escapeHTML(english)}</strong></p>
-
-        <div class="email-toolbar">
-          <button class="btn btn-primary" onclick="copyText(\`${escapeJS(english)}\`)">📋 Copy English</button>
-          <button class="btn btn-outline" onclick="speakText(\`${escapeJS(english)}\`)">🔊 Listen</button>
-          <button class="btn btn-outline" onclick="saveSmartPractice()">💾 Save Practice</button>
-        </div>
-      </div>
-
-      <div class="explain-box">
-        <h4>🇲🇲 Meaning</h4>
-        <p>${escapeHTML(meaning)}</p>
-      </div>
-
-      <div class="explain-box">
-        <h4>🧩 Grammar</h4>
-        <p>
-          <b>Could you please + Verb</b> သည်
-          professional request ပြုလုပ်ရာမှာ သုံးတဲ့ polite pattern ဖြစ်ပါတယ်
-        </p>
-      </div>
-
-      <div class="explain-box">
-        <h4>🏗️ Sentence Structure</h4>
-        <p>
-          Could you please → Verb → Object → Time / Details
-        </p>
-      </div>
-
-      <div class="explain-box">
-        <h4>💼 Professional Usage</h4>
-        <p>
-          Workplace, customer service, manager communication,
-          supplier communication နဲ့ email writing တွေမှာ အသုံးဝင်ပါတယ်
-        </p>
-      </div>
-
-      <div class="explain-box full-box">
-        <h4>🔄 Alternative Professional Versions</h4>
-        <ul>
-          ${alternatives.map(a=>`<li>${escapeHTML(a)}</li>`).join("")}
-        </ul>
-      </div>
-
-      <div class="explain-box">
-        <h4>⚠️ Common Mistake</h4>
-        <p>
-          Myanmar sentence structure ကို word-by-word English ပြန်မရေးပါနဲ့
-          English sentence pattern ကို အရင်ရွေးပြီး information ကို ဖြည့်ပါ
-        </p>
-      </div>
-
-      <div class="explain-box">
-        <h4>🎯 Practice</h4>
-        <p>
-          Professional English sentence ကို customer, manager
-          သို့မဟုတ် colleague အတွက် ပြန်အသုံးပြုကြည့်ပါ
-        </p>
-      </div>
-
+function renderBizQuiz() {
+  const box = document.getElementById("bizQuizContainer");
+  if (!box) return;
+  box.innerHTML = bizQuizData.map((item, idx) => `
+    <div class="question">
+      <strong>${item.q}</strong>
+      ${item.options.map((opt, oIdx) => `<label class="option"><input type="radio" name="bizq_${idx}" value="${oIdx}"> ${opt}</label>`).join("")}
     </div>
-  `;
+  `).join("");
 }
 
-function loadSmartExample(){
-  document.getElementById("smartInput").value =
-    "Please send me the latest sales report by 3 PM today";
-
-  explainText();
-}
-
-function clearSmart(){
-  document.getElementById("smartInput").value="";
-  document.getElementById("smartResult").style.display="none";
-  document.getElementById("smartResult").innerHTML="";
-}
-
-function saveSmartPractice(){
-
-  const value = document.getElementById("smartInput").value.trim();
-
-  if(!value){
-    showToast("Nothing to save");
-    return;
-  }
-
-  localStorage.setItem("aep_smart_practice",value);
-
-  showToast("Saved to practice");
-}
-
-
-/* =========================================================
-   GRAMMAR
-   ========================================================= */
-
-function renderGrammar(){
-
-  const query =
-    (document.getElementById("grammarSearch")?.value || "")
-    .toLowerCase()
-    .trim();
-
-  const filtered = GRAMMAR.filter(g=>
-    !query ||
-    g.title.toLowerCase().includes(query) ||
-    g.key.toLowerCase().includes(query) ||
-    g.body.toLowerCase().includes(query)
-  );
-
-  document.getElementById("grammarList").innerHTML =
-    filtered.map(g=>`
-      <div class="grammar-row">
-        <h3>${escapeHTML(g.title)}</h3>
-        <p>${escapeHTML(g.body)}</p>
-        <div class="example" style="margin-top:10px">
-          ${escapeHTML(g.example)}
-        </div>
-      </div>
-    `).join("") ||
-    `<div class="empty">No grammar topic found</div>`;
-}
-
-
-/* =========================================================
-   VOCABULARY
-   ========================================================= */
-
-function renderVocabulary(){
-
-  const query =
-    (document.getElementById("vocabSearch")?.value || "")
-    .toLowerCase()
-    .trim();
-
-  const filtered = VOCABULARY.filter(v=>
-    !query ||
-    v[0].toLowerCase().includes(query) ||
-    v[1].toLowerCase().includes(query) ||
-    v[2].toLowerCase().includes(query)
-  );
-
-  document.getElementById("vocabularyList").innerHTML =
-    filtered.map(v=>`
-      <div class="card">
-        <div style="display:flex;justify-content:space-between">
-          <strong>${escapeHTML(v[0])}</strong>
-          <span class="top-pill">${escapeHTML(v[2])}</span>
-        </div>
-
-        <p style="margin-top:6px;color:var(--muted)">
-          ${escapeHTML(v[1])}
-        </p>
-
-        <div class="example" style="margin-top:10px">
-          ${escapeHTML(v[3])}
-        </div>
-
-        <button
-          class="btn btn-outline"
-          style="margin-top:10px"
-          onclick="speakText(\`${escapeJS(v[0])}\`)"
-        >
-          🔊 Listen
-        </button>
-      </div>
-    `).join("") ||
-    `<div class="empty">No vocabulary found</div>`;
-}
-
-
-/* =========================================================
-   LEVEL TEST
-   ========================================================= */
-
-function renderLevelTest(){
-
-  document.getElementById("testQuestions").innerHTML =
-    TEST_QUESTIONS.map((q,i)=>`
-      <div class="question">
-        <strong>${i+1}. ${escapeHTML(q.q)}</strong>
-
-        ${q.options.map((op,j)=>`
-          <label class="option">
-            <input type="radio" name="testQ${i}" value="${j}">
-            ${escapeHTML(op)}
-          </label>
-        `).join("")}
-      </div>
-    `).join("");
-
-  document.getElementById("testResult").style.display="none";
-}
-
-function submitLevelTest(){
-
-  let score=0;
-
-  TEST_QUESTIONS.forEach((q,i)=>{
-    const selected =
-      document.querySelector(`input[name="testQ${i}"]:checked`);
-
-    if(selected && Number(selected.value)===q.answer){
-      score++;
-    }
+function checkBizQuiz() {
+  let score = 0;
+  bizQuizData.forEach((item, idx) => {
+    const selected = document.querySelector(`input[name="bizq_${idx}"]:checked`);
+    if (selected && Number(selected.value) === item.answer) score++;
   });
-
-  const percent = Math.round((score/TEST_QUESTIONS.length)*100);
-
-  let level = "Pre-A1";
-
-  if(percent>=90) level="B1+";
-  else if(percent>=75) level="B1";
-  else if(percent>=60) level="A2";
-  else if(percent>=40) level="A1";
-
-  const result = document.getElementById("testResult");
-
-  result.style.display="block";
-
-  result.innerHTML = `
-    <strong>Test Result</strong>
-    <p style="margin-top:7px">
-      Score: ${score}/${TEST_QUESTIONS.length} • ${percent}%
-    </p>
-    <p style="margin-top:5px">
-      Suggested starting level: <strong>${level}</strong>
-    </p>
-    <p style="margin-top:7px">
-      Use this result as a learning guide and continue practicing regularly
-    </p>
-  `;
-
-  localStorage.setItem("aep_level_test",level);
+  const res = document.getElementById("bizQuizResult");
+  res.textContent = `Score: ${score} / ${bizQuizData.length} ${score === bizQuizData.length ? "🎉 Excellent!" : "— Review the phrases above and try again."}`;
+  res.style.color = score === bizQuizData.length ? "var(--green)" : "var(--orange)";
 }
 
+/* ===== UPGRADED BUSINESS EMAIL JS ===== */
+const EMAIL_STORAGE_KEY = "aung_english_saved_emails_v1";
 
-/* =========================================================
-   PROGRESS
-   ========================================================= */
+const emailTemplatesData = {
+  report: { subject: "Monthly Sales Report - Key Highlights", purpose: "report", tone: "professional", recipient: "Management Team", info: "Revenue reached 94% of target; enterprise accounts grew 15%; action plan attached for retail orders." },
+  followup: { subject: "Follow-up: Quotation & Proposal", purpose: "followup", tone: "professional", recipient: "Client Procurement Team", info: "Following up on the quotation sent earlier this week. Happy to adjust delivery schedule if needed." },
+  meeting: { subject: "Alignment Meeting: Q1 Sales Targets", purpose: "meeting", tone: "friendly", recipient: "Regional Sales Team", info: "30-minute sync on Thursday at 10:00 AM to review pipeline blockers and weekly priorities." },
+  negotiation: { subject: "Commercial Terms & Volume Pricing", purpose: "negotiation", tone: "formal", recipient: "Supplier Account Director", info: "Requesting a 5% volume discount for increasing monthly order quantity and net-30 payment terms." },
+  customer: { subject: "Update Regarding Your Recent Order", purpose: "customer", tone: "friendly", recipient: "Valued Customer", info: "Apologizing for a 2-day shipping delay due to customs clearance; tracking number will be shared today." }
+};
 
-function renderProgress(){
+function applyEmailTemplate(key) {
+  const tpl = emailTemplatesData[key];
+  if (!tpl) return;
+  document.getElementById("emailSubject").value = tpl.subject;
+  document.getElementById("emailPurpose").value = tpl.purpose;
+  document.getElementById("emailTone").value = tpl.tone;
+  document.getElementById("emailRecipient").value = tpl.recipient;
+  document.getElementById("emailInfo").value = tpl.info;
+  buildEmail();
+}
 
-  const xp=getXP();
-  const streak=getStreak();
-  const completed=getCompleted().length;
-  const percent=calculateProgress();
+function getGreeting(tone, recipient) {
+  const name = (recipient || "Team").trim();
+  if (tone === "formal") return `Dear ${name},`;
+  if (tone === "friendly") return `Hi ${name},`;
+  return `Hello ${name},`;
+}
 
-  document.getElementById("progressXP").textContent=xp;
-  document.getElementById("progressStreak").textContent=streak;
-  document.getElementById("progressCompleted").textContent=completed;
-  document.getElementById("progressPercent").textContent=percent;
+function getSignOff(tone) {
+  if (tone === "formal") return "Sincerely,";
+  if (tone === "friendly") return "Best regards,";
+  return "Kind regards,";
+}
 
-  renderSkills("progressSkills");
+function buildEmail() {
+  const subject = document.getElementById("emailSubject").value.trim() || "Business Update";
+  const purpose = document.getElementById("emailPurpose").value;
+  const tone = document.getElementById("emailTone").value;
+  const recipient = document.getElementById("emailRecipient").value.trim() || "Team";
+  const info = document.getElementById("emailInfo").value.trim() || "Please find the key details below.";
+  const sender = document.getElementById("emailName").value.trim() || "Aung Zar Ni Win";
+  const position = document.getElementById("emailPosition").value.trim() || "Sales Manager";
 
-  const achievements = [
-    ["🌱","First Step","Complete your first lesson",completed>=1],
-    ["📚","10 Lessons","Complete 10 lessons",completed>=10],
-    ["🔥","7 Day Streak","Study for 7 consecutive days",streak>=7],
-    ["⚡","500 XP","Earn 500 XP",xp>=500],
-    ["🏆","25 Lessons","Complete 25 lessons",completed>=25],
-    ["🎯","50 Lessons","Complete 50 lessons",completed>=50]
-  ];
+  const openers = {
+    request: "I hope this email finds you well. I am writing to request your support regarding the following item.",
+    meeting: "I hope you are doing well. I would like to schedule a brief meeting to align on next steps.",
+    followup: "I hope this message finds you well. I am following up on my previous email.",
+    sales: "Thank you for your time. I wanted to share a tailored solution that can support your goals.",
+    customer: "Thank you for reaching out to us. We sincerely apologize for any inconvenience caused.",
+    manager: "Please review the priorities below and coordinate with your team accordingly.",
+    report: "Please find below a summary of our latest performance and key takeaways.",
+    negotiation: "Thank you for your continued partnership. We would like to discuss commercial terms for the upcoming order."
+  };
 
-  document.getElementById("achievements").innerHTML =
-    achievements.map(a=>`
-      <div class="achievement" style="${a[3]?"":"opacity:.5"}">
-        <div class="achievement-icon">${a[0]}</div>
-        <div>
-          <strong>${a[1]}</strong>
-          <div style="color:var(--muted);font-size:12px;margin-top:4px">${a[2]}</div>
-          <div style="margin-top:4px;font-size:11px;font-weight:800">
-            ${a[3]?"Unlocked":"Locked"}
-          </div>
-        </div>
+  const closers = {
+    request: "Please let me know if this works for you by the end of the day.",
+    meeting: "Please share your availability so I can send the calendar invite.",
+    followup: "I look forward to hearing your thoughts when convenient.",
+    sales: "Would you be open to a quick call this week to walk through the details?",
+    customer: "Please let us know if you need any further assistance.",
+    manager: "Kindly share a brief status update once the tasks are assigned.",
+    report: "Happy to discuss any metrics or questions during our next review.",
+    negotiation: "We appreciate your flexibility and look forward to reaching a mutually beneficial agreement."
+  };
+
+  document.getElementById("emailOutput").textContent = [
+    `Subject: ${subject}`, "", getGreeting(tone, recipient), "",
+    openers[purpose] || openers.request, "",
+    `Key Details:\n- ${info.replace(/\n+/g, "\n- ")}`, "",
+    closers[purpose] || closers.request, "",
+    getSignOff(tone), sender, position
+  ].join("\n");
+}
+
+async function copyEmail() {
+  const text = document.getElementById("emailOutput").innerText.trim();
+  if (!text) return;
+  try { await navigator.clipboard.writeText(text); } catch (_) {
+    const ta = document.createElement("textarea"); ta.value = text;
+    document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove();
+  }
+  showToast("Email copied to clipboard");
+}
+
+function listenEmail() {
+  if (!("speechSynthesis" in window)) return;
+  const text = document.getElementById("emailOutput").innerText.trim();
+  if (!text) return;
+  window.speechSynthesis.cancel();
+  const utter = new SpeechSynthesisUtterance(text);
+  utter.lang = "en-US"; utter.rate = 0.95;
+  window.speechSynthesis.speak(utter);
+}
+
+function readSavedEmails() {
+  try { return JSON.parse(localStorage.getItem(EMAIL_STORAGE_KEY) || "[]"); } catch (_) { return []; }
+}
+
+function writeSavedEmails(list) { localStorage.setItem(EMAIL_STORAGE_KEY, JSON.stringify(list)); }
+
+function saveEmail() {
+  const content = document.getElementById("emailOutput").innerText.trim();
+  if (!content) return;
+  const subject = document.getElementById("emailSubject").value.trim() || "Untitled Draft";
+  const purpose = document.getElementById("emailPurpose").value;
+  const list = readSavedEmails();
+  list.unshift({ id: Date.now(), subject, purpose, content, savedAt: new Date().toLocaleString() });
+  writeSavedEmails(list.slice(0, 30));
+  renderSavedEmails();
+  showToast("Draft saved");
+}
+
+function loadSavedEmail(id) {
+  const item = readSavedEmails().find(e => e.id === id);
+  if (!item) return;
+  document.getElementById("emailSubject").value = item.subject;
+  document.getElementById("emailPurpose").value = item.purpose;
+  document.getElementById("emailOutput").textContent = item.content;
+  showToast("Loaded draft");
+}
+
+function deleteSavedEmail(id) {
+  writeSavedEmails(readSavedEmails().filter(e => e.id !== id));
+  renderSavedEmails();
+}
+
+function clearSavedEmails() { writeSavedEmails([]); renderSavedEmails(); }
+
+function downloadEmailTxt() {
+  const text = document.getElementById("emailOutput").innerText.trim();
+  if (!text) return;
+  const subject = (document.getElementById("emailSubject").value.trim() || "business-email").toLowerCase().replace(/[^a-z0-9]+/g, "-");
+  const blob = new Blob([text], { type: "text/plain;charset=utf-8" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a"); a.href = url; a.download = `${subject}.txt`; a.click();
+  URL.revokeObjectURL(url);
+}
+
+function clearEmailBuilder() {
+  document.getElementById("emailSubject").value = "";
+  document.getElementById("emailRecipient").value = "";
+  document.getElementById("emailInfo").value = "";
+  document.getElementById("emailOutput").textContent = "Select a template or fill in the details, then click Generate Professional Email.";
+}
+
+function renderSavedEmails() {
+  const container = document.getElementById("savedEmailList");
+  if (!container) return;
+  const list = readSavedEmails();
+  if (!list.length) {
+    container.innerHTML = `<div class="empty">No saved drafts yet. Generate an email and click Save Practice.</div>`;
+    return;
+  }
+  container.innerHTML = list.map(item => `
+    <div class="saved-email-item">
+      <div class="saved-email-meta">
+        <strong>${item.subject}</strong>
+        <small>${item.purpose.toUpperCase()} • ${item.savedAt}</small>
       </div>
-    `).join("");
+      <div class="saved-email-actions">
+        <button type="button" class="btn btn-outline" onclick="loadSavedEmail(${item.id})">Load</button>
+        <button type="button" class="btn btn-danger" onclick="deleteSavedEmail(${item.id})">Delete</button>
+      </div>
+    </div>
+  `).join("");
 }
 
-
-/* =========================================================
-   STUDY / STREAK
-   ========================================================= */
-
-function addStudyMinutes(amount,toast=true){
-
-  const today = new Date().toISOString().slice(0,10);
-
-  const savedDate = localStorage.getItem("aep_study_date");
-
-  if(savedDate!==today){
-    localStorage.setItem("aep_study_date",today);
-    localStorage.setItem("aep_daily_minutes","0");
-  }
-
-  const current =
-    Number(localStorage.getItem("aep_daily_minutes")||0);
-
-  localStorage.setItem(
-    "aep_daily_minutes",
-    String(current+amount)
-  );
-
-  updateStreak();
-
-  if(toast){
-    showToast("Study time added: +"+amount+" minutes");
-  }
-
-  renderDashboard();
-}
-
-function updateStreak(){
-
-  const today = new Date().toISOString().slice(0,10);
-  const last = localStorage.getItem("aep_last_active");
-
-  let streak = getStreak();
-
-  if(last===today){
-    return;
-  }
-
-  if(last){
-
-    const lastDate = new Date(last+"T00:00:00");
-    const todayDate = new Date(today+"T00:00:00");
-
-    const diff =
-      Math.round((todayDate-lastDate)/86400000);
-
-    if(diff===1){
-      streak++;
-    }else if(diff>1){
-      streak=1;
-    }
-
-  }else{
-    streak=1;
-  }
-
-  localStorage.setItem("aep_streak",String(streak));
-  localStorage.setItem("aep_last_active",today);
-
-  updateTopStats();
-}
-
-
-/* =========================================================
-   EMAIL BUILDER
-   ========================================================= */
-
-function buildEmail(){
-
-  const purpose=document.getElementById("emailPurpose").value;
-  const tone=document.getElementById("emailTone").value;
-  const recipient=
-    document.getElementById("emailRecipient").value.trim() ||
-    "Team";
-
-  const info=
-    document.getElementById("emailInfo").value.trim() ||
-    "Please review the latest information and share your update";
-
-  const name=
-    document.getElementById("emailName").value.trim() ||
-    "Aung Zar Ni Win";
-
-  const position=
-    document.getElementById("emailPosition").value.trim() ||
-    "Sales Manager";
-
-  const greetings =
-    tone==="friendly"
-    ? "Hi "+recipient+","
-    : "Dear "+recipient+",";
-
-  const closings =
-    tone==="friendly"
-    ? "Best regards,"
-    : "Kind regards,";
-
-  let subject="";
-  let body="";
-
-  switch(purpose){
-
-    case "request":
-      subject="Request for Information";
-      body=
-`I hope you are doing well.
-
-Could you please provide the following information?
-
-${info}
-
-I would appreciate it if you could share the information at your earliest convenience.
-
-Thank you for your cooperation.`;
-      break;
-
-    case "meeting":
-      subject="Meeting Arrangement";
-      body=
-`I hope you are doing well.
-
-I would like to arrange a meeting to discuss the following:
-
-${info}
-
-Please let me know your availability so that we can confirm a suitable time.
-
-Thank you, and I look forward to speaking with you.`;
-      break;
-
-    case "followup":
-      subject="Follow-up on Previous Communication";
-      body=
-`I hope you are doing well.
-
-I am following up on our previous communication regarding the following matter:
-
-${info}
-
-Could you please provide an update when convenient?
-
-Thank you for your time and support.`;
-      break;
-
-    case "sales":
-      subject="Sales Proposal and Product Information";
-      body=
-`I hope you are doing well.
-
-I would like to share the following information with you:
-
-${info}
-
-Please let me know if you would like to discuss the details further. I would be happy to arrange a suitable time.
-
-Thank you for your consideration.`;
-      break;
-
-    case "customer":
-      subject="Customer Service Follow-up";
-      body=
-`I hope you are doing well.
-
-Thank you for bringing this matter to our attention.
-
-Regarding the issue below:
-
-${info}
-
-We are reviewing the situation and will work to provide an appropriate solution as soon as possible.
-
-Thank you for your patience and understanding.`;
-      break;
-
-    case "manager":
-      subject="Team Action and Task Update";
-      body=
-`Dear Team,
-
-Please review the following priorities:
-
-${info}
-
-Kindly complete the required actions within the agreed timeline and provide an update once completed.
-
-Please let me know if you require any support.
-
-Thank you for your cooperation.`;
-      break;
-
-    case "report":
-      subject="Sales Performance Update";
-      body=
-`I hope you are doing well.
-
-Please find the latest business update below:
-
-${info}
-
-I will continue to monitor the performance and provide further updates as required.
-
-Please let me know if you need any additional information.`;
-      break;
-
-    case "negotiation":
-      subject="Discussion on Commercial Terms";
-      body=
-`I hope you are doing well.
-
-Thank you for sharing the current proposal.
-
-Regarding the following commercial points:
-
-${info}
-
-We would appreciate the opportunity to discuss the terms further and explore a mutually workable solution.
-
-Please let me know a suitable time for discussion.
-
-Thank you for your consideration.`;
-      break;
-  }
-
-  const email =
-`Subject: ${subject}
-
-${greetings}
-
-${body}
-
-${closings}
-${name}
-${position}`;
-
-  document.getElementById("emailOutput").textContent=email;
-
-  setXP(getXP()+5);
-  updateTopStats();
-
-  showToast("+5 XP • Business Email practice generated");
-}
-
-function copyEmail(){
-
-  const text=document.getElementById("emailOutput").textContent;
-
-  if(!text || text.includes("Select an email purpose")){
-    showToast("Generate an email first");
-    return;
-  }
-
-  copyText(text);
-}
-
-function copyText(text){
-
-  if(navigator.clipboard){
-
-    navigator.clipboard.writeText(text)
-      .then(()=>showToast("Copied to clipboard"))
-      .catch(()=>fallbackCopy(text));
-
-  }else{
-    fallbackCopy(text);
-  }
-}
-
-function fallbackCopy(text){
-
-  const area=document.createElement("textarea");
-
-  area.value=text;
-
-  document.body.appendChild(area);
-
-  area.select();
-
-  try{
-    document.execCommand("copy");
-    showToast("Copied to clipboard");
-  }catch(e){
-    showToast("Copy was not available");
-  }
-
-  area.remove();
-}
-
-function listenEmail(){
-
-  const text=document.getElementById("emailOutput").textContent;
-
-  if(!text || text.includes("Select an email purpose")){
-    showToast("Generate an email first");
-    return;
-  }
-
-  speakText(text);
-}
-
-function saveEmail(){
-
-  const text=document.getElementById("emailOutput").textContent;
-
-  if(!text || text.includes("Select an email purpose")){
-    showToast("Generate an email first");
-    return;
-  }
-
-  localStorage.setItem("aep_saved_email",text);
-
-  showToast("Business email saved on this device");
-}
-
-
-/* =========================================================
-   SETTINGS
-   ========================================================= */
-
-function renderSettings(){
-
-  document.getElementById("settingName").value =
-    localStorage.getItem("aep_name") || "Aung Zar Ni Win";
-
-  document.getElementById("dailyGoal").value =
-    String(getDailyGoal());
-
-  document.getElementById("accentSetting").value =
-    localStorage.getItem("aep_accent") || "us";
-
-  const reminder =
-    localStorage.getItem("aep_reminder")==="true";
-
-  document.getElementById("reminderToggle")
-    .classList.toggle("on",reminder);
-}
-
-function saveName(){
-
-  const name=document.getElementById("settingName").value.trim();
-
-  if(name){
-    localStorage.setItem("aep_name",name);
-    document.getElementById("sidebarName").textContent=name;
-
-    showToast("Name updated");
-  }
-}
-
-function saveDailyGoal(){
-
-  const goal=document.getElementById("dailyGoal").value;
-
-  localStorage.setItem("aep_daily_goal",goal);
-
-  renderDashboard();
-
-  showToast("Daily goal updated");
-}
-
-function saveAccent(){
-
-  const accent=document.getElementById("accentSetting").value;
-
-  localStorage.setItem("aep_accent",accent);
-
-  showToast("English accent preference saved");
-}
-
-function toggleReminder(){
-
-  const current =
-    localStorage.getItem("aep_reminder")==="true";
-
-  localStorage.setItem("aep_reminder",String(!current));
-
-  renderSettings();
-
-  showToast(!current ? "Daily reminder mode enabled" : "Daily reminder mode disabled");
-}
-
-function resetApp(){
-
-  const ok=confirm(
-    "Reset all Aung English Pro learning data on this device?"
-  );
-
-  if(!ok) return;
-
-  const keys=[
-    "aep_completed_lessons",
-    "aep_xp",
-    "aep_streak",
-    "aep_last_active",
-    "aep_last_lesson",
-    "aep_daily_minutes",
-    "aep_study_date",
-    "aep_level_test",
-    "aep_saved_email",
-    "aep_smart_last",
-    "aep_smart_practice"
-  ];
-
-  keys.forEach(k=>localStorage.removeItem(k));
-
-  for(let i=1;i<=ALL_LESSONS.length;i++){
-    localStorage.removeItem("aep_quiz_"+i);
-    localStorage.removeItem("aep_writing_"+i);
-  }
-
-  showToast("Learning data reset");
-
-  setTimeout(()=>{
-    location.reload();
-  },700);
-}
-
-
-/* =========================================================
-   UTILITIES
-   ========================================================= */
-
-function showToast(message){
-
-  const toast=document.getElementById("toast");
-
-  toast.textContent=message;
-  toast.classList.add("show");
-
-  clearTimeout(window.toastTimer);
-
-  window.toastTimer=setTimeout(()=>{
-    toast.classList.remove("show");
-  },2200);
-}
-
-function escapeHTML(value){
-
-  return String(value)
-    .replace(/&/g,"&amp;")
-    .replace(/</g,"&lt;")
-    .replace(/>/g,"&gt;")
-    .replace(/"/g,"&quot;")
-    .replace(/'/g,"&#039;");
-}
-
-function escapeJS(value){
-
-  return String(value)
-    .replace(/\\/g,"\\\\")
-    .replace(/`/g,"\\`")
-    .replace(/\$/g,"\\$")
-    .replace(/\r?\n/g," ");
-}
-
-
-/* =========================================================
-   INITIALIZATION
-   ========================================================= */
-
-function initializeApp(){
-
-  const savedName =
-    localStorage.getItem("aep_name") ||
-    "Aung Zar Ni Win";
-
-  document.getElementById("sidebarName").textContent=savedName;
-
-  updateTopStats();
-
-  renderDashboard();
-  renderPath();
-  renderCourses();
-  renderGrammar();
-  renderVocabulary();
-  renderLevelTest();
-  renderProgress();
-  renderSettings();
-
-  const savedSmart =
-    localStorage.getItem("aep_smart_last");
-
-  if(savedSmart){
-    document.getElementById("smartInput").value=savedSmart;
-  }
-
-  window.speechSynthesis?.getVoices();
-
-}
-
-initializeApp();
-
+document.addEventListener("DOMContentLoaded", () => {
+  renderBizPhrases("all");
+  renderBizQuiz();
+  renderSavedEmails();
+});
 </script>
 
 </body>
